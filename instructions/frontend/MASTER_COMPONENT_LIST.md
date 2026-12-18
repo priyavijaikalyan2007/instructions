@@ -1474,7 +1474,7 @@ DockLayout (IDE workspace)
 
 ### 21.2.10✅Split Layout Container (Resizable Panes)
 
-**Description:** Divides space into two or more panes separated by draggable dividers. Panes can be split horizontally or vertically. Each pane has configurable min/max size constraints. Panes can be collapsed to their minimum size (or to zero) by double-clicking the divider or via an API.
+**Description:** Divides space into two or more panes separated by draggable dividers. Panes can be split horizontally or vertically. Each pane has configurable min/max size constraints. Panes can be collapsed to their minimum size (or to zero) by double-clicking the divider or via an API. A second double-click restores the size the pane had before the collapse.
 
 **Algorithm:**
 
@@ -2863,7 +2863,7 @@ For side-by-side work, Split Layout Container (§21.10) is the designated compon
 
 * Horizontal or vertical split direction.  
 * Draggable dividers with min/max size constraints.  
-* Collapsible panes (double-click divider or API).  
+* Collapsible panes (double-click divider to collapse or restore, or API).  
 * Nested splits (split within a split).  
 * Size persistence across sessions.
 

@@ -74,7 +74,7 @@ Existing guides were searched for wheel, double-click, right-click, long-press, 
 | Wheel and zoom | No guide defines wheel behavior. The source's wheel change affects only its component library. |
 | Tap outside a dialog | UI_UX_COMPONENTS.md does not address outside taps. TOUCH.md section 5.1 adds the rule. No conflict. |
 | Native platforms | APPS.md defers to platform conventions. The invariants agree with Apple platform behavior: long press and secondary click open context menus, and two fingers pan or zoom. TOUCH.md states that native gesture details follow APPS.md and that the invariants still apply. |
-| Double-click on a divider | Open conflict. MASTER_COMPONENT_LIST.md lines 1477 and 2866 collapse a pane on a divider double-click. TOUCH.md section 5.1 restores the default pane size. The owner decides which rule wins. |
+| Double-click on a divider | Resolved. MASTER_COMPONENT_LIST.md collapsed a pane on a divider double-click. TOUCH.md section 5.1 restored the default pane size. The owner chose a toggle: a double tap or double click collapses the pane, and the next one restores the size the pane had before. Both guides now state that rule. |
 
 Interaction-mode wording: a person without edit permission never gets `edit`. Such a person can still get `comment`.
 

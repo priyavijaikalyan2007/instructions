@@ -991,3 +991,7 @@ Response: Wrote instructions/maintenance/touch-guidance-plan.md. The owner chose
 User: do it inline, but instead of committing and pushing directly, raise a PR so I can review teh diff.
 
 Response: Added instructions/frontend/TOUCH.md, pointer invariants and the target-size policy in UI_UX.md, and routing links. Source project facts remain at their source. Tests, link checks, and the coverage check pass. Opened a pull request for review instead of merging.
+
+User: I think double clcking a pane divider collapses or expands it to what it was before
+
+Response: TOUCH.md and MASTER_COMPONENT_LIST.md now agree. A double tap or double click on a divider collapses the pane. The next one restores the size the pane had before. The review record marks the conflict resolved.
