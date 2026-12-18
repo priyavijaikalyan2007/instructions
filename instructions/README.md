@@ -25,7 +25,7 @@ These instructions cover Swift apps for macOS and iOS, Go and Rust tools, Java a
 Existing Python, SQL, CSS, and SCSS guidance also applies where those languages are used.
 Read [REPO.md](REPO.md) for shared repository operations.
 Select [PERSISTENCE.md](PERSISTENCE.md) for stored data and [UI_UX.md](UI_UX.md) for user-facing behavior.
-Load only relevant [component profiles](UI_UX_COMPONENTS.md#select-component-profiles) and [keyboard details](frontend/KEYBOARD.md).
+Load only relevant [component profiles](UI_UX_COMPONENTS.md#select-component-profiles), [keyboard details](frontend/KEYBOARD.md), and [pointer details](frontend/TOUCH.md).
 
 Some sections describe a .NET SaaS example. Apply those sections only when they match the changed target and project model.
 Keep project-specific architecture, toolchain versions, and commands consistent with that repository's README and build configuration.
@@ -283,6 +283,7 @@ instructions/
 ├── frontend/
 │   ├── FRONTEND.md
 │   ├── KEYBOARD.md  [browser keyboard behavior]
+│   ├── TOUCH.md  [browser touch and pointer behavior]
 │   ├── FRONTEND_LOGGING.md  [configured browser logging]
 │   ├── FRONTEND_LIBRARY_SELECTION.md  [browser dependency selection]
 │   ├── FRONTEND_SELECTION.md  [configured vanilla/Bootstrap stack]
@@ -328,6 +329,7 @@ instructions/
 ├── frontend/
 │   ├── FRONTEND.md  Applicable browser standards and accessibility
 │   ├── KEYBOARD.md  [browser keyboard interactions]
+│   ├── TOUCH.md  [browser touch and pointer interactions]
 │   └── FRONTEND_LOGGING.md  [configured browser component logging]
 ├── html/
 │   └── HTML.md
@@ -416,6 +418,7 @@ instructions/
 ├── css/CSS.md                [styles]
 ├── UI_UX.md
 ├── frontend/KEYBOARD.md      [keyboard interactions]
+├── frontend/TOUCH.md         [touch and pointer interactions]
 ├── static-assets/STATIC_ASSETS.md  [applicable build and bundle sections]
 ├── SECRET_HANDLING.md        [credentials]
 ├── AIML_SECURITY.md          [AI features]

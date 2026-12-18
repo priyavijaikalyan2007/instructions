@@ -1112,6 +1112,8 @@ Large graphs should provide search and a minimap.
 
 The minimap must not be the only navigation method.
 
+Browser canvases use the gesture meanings in [TOUCH.md](frontend/TOUCH.md#52-diagramming-and-other-canvases).
+
 ### Accessible alternative
 
 A graph that communicates important data should provide a structured alternative.
@@ -1539,6 +1541,7 @@ Pointer:
 - hover behavior
 - drag behavior
 - non-drag alternative
+- touch, trackpad, and pen gestures (browser: frontend/TOUCH.md)
 
 Validation:
 - local

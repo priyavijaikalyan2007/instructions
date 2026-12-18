@@ -14,6 +14,7 @@ Created: 2026
 Read this guide for user-facing behavior in native apps, browser applications, websites, and interactive components.
 Read only the component profiles needed by the task in [UI_UX_COMPONENTS.md](UI_UX_COMPONENTS.md).
 [KEYBOARD.md](frontend/KEYBOARD.md) holds detailed browser shortcut tables and their focus scopes.
+[TOUCH.md](frontend/TOUCH.md) holds detailed browser touch, mouse, trackpad, and pen gesture tables.
 [FRONTEND.md](frontend/FRONTEND.md) holds browser implementation. [APPS.md](apps/APPS.md) holds native platform conventions.
 [SAAS.md](saas/SAAS.md) holds the enterprise shell layout. [PERSISTENCE.md](PERSISTENCE.md) holds storage mechanics.
 
@@ -280,9 +281,20 @@ Examples include:
 
 Pointer targets must meet WCAG target-size requirements.
 
-For the browser library, touch-oriented interfaces should target at least 44 by 44 CSS pixels where layout permits.
+Browser targets must meet the coarse-pointer and fine-pointer minimums in [TOUCH.md](frontend/TOUCH.md#6-thresholds).
 
 Hover information must also be available through keyboard focus or another explicit action.
+
+### Pointer invariants
+
+No component can override these four rules on any platform. The [browser gesture tables](frontend/TOUCH.md) follow from them.
+
+1. **Two fingers change the view. Two fingers never change the content.** A two-finger drag pans. A pinch zooms. A two-finger gesture never moves, resizes, draws, selects, or deletes an object.
+2. **One finger acts on the thing that it touches.** A finger on an object acts on that object. A finger on the background moves the view.
+3. **A long press and a secondary click have the same meaning.** They open the context menu for the thing below the pointer.
+4. **Each gesture has an alternative that needs only a tap or a primary click.** A hover, a drag, a pinch, a long press, and a modifier key are accelerators. They are never the only path to an action.
+
+Rule 1 has one reason. A person who navigates a diagram with two fingers must never damage the diagram by accident. Rule 4 implements Web Content Accessibility Guidelines (WCAG) 2.2 success criteria 2.5.1 and 2.5.7.
 
 ### Component states
 
@@ -839,6 +851,7 @@ A UI implementation is not complete until the engineer or reviewer checks all ap
 - [ ] Status changes are announced when required.
 - [ ] Reduced-motion preferences are respected.
 - [ ] Touch targets meet the applicable target-size requirement.
+- [ ] Two-finger gestures change only the view, and each gesture has a tap or click alternative.
 
 ### Async behavior
 

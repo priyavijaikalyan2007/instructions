@@ -82,6 +82,7 @@ Existing native platform instructions cover Apple platforms. The SDK guide index
 | AI or ML inputs, retrieval, tools, models, or outputs | [AIML_SECURITY.md](AIML_SECURITY.md), plus general security |
 | Tenant boundaries or application permissions | [SECURITY_GUIDELINES.md](SECURITY_GUIDELINES.md#tenant-isolation) and [ACCESS_CONTROL.md](ACCESS_CONTROL.md) |
 | Browser keyboard bindings or shortcut tables | [KEYBOARD.md](frontend/KEYBOARD.md) |
+| Browser touch, mouse, trackpad, or pen gestures | [TOUCH.md](frontend/TOUCH.md) |
 
 ## Select language guides
 
@@ -246,7 +247,7 @@ Read each applicable guide once. A reference to another target does not enable t
 - Always consult instructions/MIGRATIONS.md when migrating from one stack to another such as Javascript to TypeScript, Python to .NET Core etc.
 - Always consult instructions/frontend/FRONTEND.md when frontend code changes are involved.
 - Always consult instructions/DELETION.md when adding new types of resources that users will use.
-- For UI/UX work, read [UI_UX.md](UI_UX.md) and only the relevant component or keyboard references.
+- For UI/UX work, read [UI_UX.md](UI_UX.md) and only the relevant component, keyboard, or pointer references.
 - Always consult instructions/backend/API_GUIDELINES.md when implementing new APIs.
 - Always consult instructions/PERFORMANCE.md when implementing backends, frontends or APIs. It is important to keep performance in mind upfront.
 - Always consult instructions/MIGRATIONS.md when refactoring or restructuring existing code, not just when migrating between stacks.

@@ -21,7 +21,7 @@ Its browser permissions and installation lifecycle differ from a normal website.
 Common workflow, writing style, testing, logging, and security requirements remain applicable.
 Read [JavaScript](../javascript/JAVASCRIPT.md), [TypeScript](../typescript/TYPESCRIPT.md), [HTML](../html/HTML.md),
 and [CSS](../css/CSS.md) only for the actual source languages.
-Use [UI_UX.md](../UI_UX.md) and relevant [keyboard guidance](../frontend/KEYBOARD.md) for user interaction.
+Use [UI_UX.md](../UI_UX.md) and relevant [keyboard](../frontend/KEYBOARD.md) and [pointer](../frontend/TOUCH.md) guidance for user interaction.
 Read applicable [static asset](../static-assets/STATIC_ASSETS.md) build sections for bundles and packaged resources.
 Extension packaging rules take priority over ordinary website CDN examples.
 

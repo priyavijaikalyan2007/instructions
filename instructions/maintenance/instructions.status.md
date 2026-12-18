@@ -144,3 +144,9 @@ Pinned SPDX texts and hashes support offline setup. LGPL 3.0 includes its GPL 3.
 A source-only maintenance command registers reviewed inherited-file hashes while retaining older versions.
 All 77 tests pass, including execution from a copied repository, preview, cancellation, repeat runs, and generated links.
 The actual utilextensions repository was not changed. Changes are prepared on feat/project-initialization for local review.
+
+## 18 December 2026: touch and pointer registry
+
+instructions/frontend/TOUCH.md is the browser pointer counterpart of KEYBOARD.md.
+UI_UX.md owns the four pointer invariants for all platforms. TOUCH.md owns the browser thresholds.
+Source project facts from TOUCH_EXPERIENCE.md remain at their source. See touch-guidance-review.md.
