@@ -12,7 +12,7 @@ Created: 2026
 <!--
   ⚓ CONCEPT: KeyboardShortcutRegistry
   📜 PURPOSE: Defines the canonical set of keyboard combinations for the enterprise browser profile to ensure consistency across all sub-apps (Diagramming, ToDo, Project Mgmt, etc.).
-  🔗 RELATES: [[UI_UX]], [[AccessibilityFocus]], [[MASTER_COMPONENT_LIST]]
+  🔗 RELATES: [[UI_UX]], [[TOUCH]], [[AccessibilityFocus]], [[MASTER_COMPONENT_LIST]]
   ⚡ FLOW: [User Input] -> [Component Event Listener] -> [Keyboard Registry Mapping]
 -->
 
@@ -23,6 +23,7 @@ These tables describe the enterprise browser shell and named browser component p
 Native applications follow platform conventions in [APPS.md](../apps/APPS.md#apple-ui-conventions).
 Component bindings apply while that component owns focus. Shell bindings apply outside those component interactions.
 This keeps editor actions, such as Bold or Insert Link, distinct from shell panel or palette actions.
+[TOUCH.md](TOUCH.md) is the pointer counterpart of this registry.
 
 ## 1. Global Standard Shortcuts (OS Parity)
 

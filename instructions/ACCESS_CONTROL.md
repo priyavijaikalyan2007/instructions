@@ -579,6 +579,8 @@ function loadSharingSettings(resourceId) {
 
 ## Disabling Canvas Interactions for Viewers
 
+Open the canvas for a viewer in the `view` interaction mode from [TOUCH.md](frontend/TOUCH.md#2-interaction-modes). The checks below enforce that mode.
+
 For canvas-based applications using Cytoscape.js, viewers must not be able to:
 - Drag/move nodes
 - Use box selection

@@ -28,6 +28,7 @@ Read their sections only when that component uses the named stack or the corresp
 | Common interaction and save safety | [UI_UX.md](../UI_UX.md) |
 | Selected component behavior profiles | [UI_UX_COMPONENTS.md](../UI_UX_COMPONENTS.md) |
 | Browser keyboard registry | [KEYBOARD.md](KEYBOARD.md) |
+| Browser touch and pointer gestures | [TOUCH.md](TOUCH.md) |
 | Persistence integrity across adapters | [PERSISTENCE.md](../PERSISTENCE.md) |
 | Browser TypeScript source | [TYPESCRIPT.md](../typescript/TYPESCRIPT.md) |
 | Shared JavaScript source rules | [JAVASCRIPT.md](../javascript/JAVASCRIPT.md) |
@@ -276,6 +277,7 @@ Bootstrap and the theme catalog below apply only to that configured design syste
   - Fit to window
   - Grid snapping
   - Auto layout features
+- Implement standard touch, mouse, trackpad, and pen gestures. See instructions/frontend/TOUCH.md for guidance.
 
 ## 3.3. Help and Onboarding
 
@@ -1044,7 +1046,7 @@ The Bootstrap grid, font sizes, and color palette below are examples for that co
 
 ## Browser feedback surfaces
 
-*   **Hover:** Interactive elements must have a hover state to indicate clickability.
+*   **Hover:** Interactive elements must have a hover state to indicate clickability on devices that support hover. Put hover styles in `@media (hover: hover)` so that a tap does not leave a hover style. See [TOUCH.md](TOUCH.md#8-implementation-rules).
 *   **Focus:** Focus rings are mandatory for accessibility. Never remove `outline: none` without replacing it.
 *   **Loading & Progress (Crucial):**
     *   **Never leave the user guessing.** If an operation takes > 200ms, show an indicator.
