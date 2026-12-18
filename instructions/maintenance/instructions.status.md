@@ -150,3 +150,4 @@ The actual utilextensions repository was not changed. Changes are prepared on fe
 instructions/frontend/TOUCH.md is the browser pointer counterpart of KEYBOARD.md.
 UI_UX.md owns the four pointer invariants for all platforms. TOUCH.md owns the browser thresholds.
 Source project facts from TOUCH_EXPERIENCE.md remain at their source. See touch-guidance-review.md.
+A double tap or double click on a pane divider toggles collapse. A collapsed pane returns to its earlier size.

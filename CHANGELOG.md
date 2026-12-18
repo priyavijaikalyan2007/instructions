@@ -17,6 +17,7 @@ Created: 2026
 - Added four pointer invariants to the shared UI guide for all platforms.
 - Required browser targets of 44 pixels on coarse pointers and 24 pixels on fine pointers.
 - Limited hover styles to devices that support hover.
+- Made a double tap or double click on a pane divider collapse the pane or restore its earlier size.
 
 ## 23 October 2026: contextual platform and language selection
 
