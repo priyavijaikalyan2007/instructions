@@ -20,7 +20,7 @@ Created: 2026
 
 Read the common pointer behavior and the four pointer invariants in [UI_UX.md](../UI_UX.md#pointer-invariants).
 These tables describe the browser profile and named browser component profiles.
-Native applications follow platform conventions in [APPS.md](../apps/APPS.md#apple-ui-conventions).
+Native applications follow platform conventions in [APPS.md](../apps/APPS.md#apple-ui-conventions) for gesture details. The pointer invariants still apply.
 Named catalog components describe intended roles. Their availability comes from the consuming project's catalog.
 This guide is the pointer counterpart of [KEYBOARD.md](KEYBOARD.md). A gesture must perform the same action in every component that supports that gesture.
 
@@ -51,7 +51,7 @@ Use these terms in specifications, code, and reviews. Do not use a different wor
 
 ## 2. Interaction modes
 
-The four [pointer invariants](../UI_UX.md#pointer-invariants) apply in each mode. A mode never overrides them.
+Read the [pointer invariants](../UI_UX.md#pointer-invariants) before the modes.
 
 Each component that can change content accepts an `interactionMode` option. The application sets the option. The component never selects a mode from the viewport width or from the device type.
 
@@ -69,7 +69,7 @@ Additional rules:
 - In `view` and `comment` modes, a one-finger drag on an object pans the view, because the object cannot move.
 - Provide a visible control to change the mode when the person has permission to edit.
 - Show the current mode in the toolbar or the status bar.
-- A person without edit permission gets `view`. [ACCESS_CONTROL.md](../ACCESS_CONTROL.md#disabling-canvas-interactions-for-viewers) defines the permission checks.
+- A person without edit permission never gets `edit`. [ACCESS_CONTROL.md](../ACCESS_CONTROL.md#disabling-canvas-interactions-for-viewers) defines the permission checks.
 
 ## 3. Gesture meanings for touch
 

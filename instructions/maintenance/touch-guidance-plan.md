@@ -11,7 +11,7 @@ Created: 2026
 
 # Touch and pointer guidance fold plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Track progress in your task list. Do not tick boxes in this file: it is part of the template baseline.
+> **For agents:** Execute this plan task by task. Track progress in your task list. Do not tick boxes in this file: it is part of the template baseline.
 
 **Goal:** Add the reusable rules of `~/Work/TOUCH_EXPERIENCE.md` to this instruction library: a browser pointer registry beside `KEYBOARD.md`, and platform-neutral pointer invariants in `UI_UX.md`.
 
@@ -24,9 +24,9 @@ Each routing file that links to `KEYBOARD.md` also links to `TOUCH.md`. The sour
 ## Global Constraints
 
 - Scope: only TOUCH_EXPERIENCE.md. Make no change for UI_EXPERIENCE.md or LANGUAGE.md. Both are already folded.
-- Source: `/Users/vijaikalyan/Work/TOUCH_EXPERIENCE.md`, 517 lines, SHA-256 prefix `c2ed655a6833e8fa`. Read it. Never modify it.
-- Tool directory: `T=/private/tmp/claude-501/-Users-vijaikalyan-Work-pvk2007-instructions/9059815a-a054-4e38-aef2-b4bda2a228a9/scratchpad`. Shell variables do not persist between calls, so each command block sets `T`. In a different session, use that session's scratchpad path instead. Never commit the tools.
-- Work from the repository root `/Users/vijaikalyan/Work/pvk2007/instructions`.
+- Source: `~/Work/TOUCH_EXPERIENCE.md`, 517 lines, SHA-256 prefix `c2ed655a6833e8fa`. Read it. Never modify it.
+- Tool directory: `T=${TMPDIR:-/tmp}/touch-guidance-tools`. Shell variables do not persist between calls, so each command block sets `T`. Create the directory first. Never commit the tools.
+- Work from the repository root.
 - Writing style follows `instructions/LANGUAGE.md`. The source already uses that style. Copy approved text verbatim.
 - New guides carry the repository SPDX header, a new lowercase `uuidgen` File GUID, and an `<!-- AGENT: ... -->` line.
 - Preserve each edited guide's encoding and header. Edit `instructions/frontend/FRONTEND.md` (CP1252) only with the helper in Task 4.
@@ -92,7 +92,7 @@ Pointer invariant 4 generalizes them to pinch, long press, and modifier keys. Bo
 - [ ] **Step 1: Create the branch**
 
 ```bash
-cd /Users/vijaikalyan/Work/pvk2007/instructions
+cd "$(git rev-parse --show-toplevel)"
 git switch -c docs/touch-guidance
 ```
 
@@ -191,7 +191,7 @@ if __name__ == '__main__':
 - [ ] **Step 4: Record the baseline state**
 
 ```bash
-T=/private/tmp/claude-501/-Users-vijaikalyan-Work-pvk2007-instructions/9059815a-a054-4e38-aef2-b4bda2a228a9/scratchpad
+T=${TMPDIR:-/tmp}/touch-guidance-tools
 python3 -I $T/coverage.py ~/Work/TOUCH_EXPERIENCE.md .
 python3 -I $T/check_links.py . instructions/UI_UX.md instructions/UI_UX_COMPONENTS.md \
   instructions/frontend/KEYBOARD.md instructions/frontend/FRONTEND.md instructions/WORKFLOW.md \
@@ -324,7 +324,7 @@ if __name__ == '__main__':
 - [ ] **Step 2: Build the guide**
 
 ```bash
-T=/private/tmp/claude-501/-Users-vijaikalyan-Work-pvk2007-instructions/9059815a-a054-4e38-aef2-b4bda2a228a9/scratchpad
+T=${TMPDIR:-/tmp}/touch-guidance-tools
 python3 -I $T/build_touch.py ~/Work/TOUCH_EXPERIENCE.md "$(uuidgen | tr A-Z a-z)" instructions/frontend/TOUCH.md
 ```
 
@@ -341,7 +341,7 @@ Expected: only the three checklist lines, `sections 3, 4, and 5`, `section 7 req
 - [ ] **Step 4: Check encoding, links, and coverage**
 
 ```bash
-T=/private/tmp/claude-501/-Users-vijaikalyan-Work-pvk2007-instructions/9059815a-a054-4e38-aef2-b4bda2a228a9/scratchpad
+T=${TMPDIR:-/tmp}/touch-guidance-tools
 file instructions/frontend/TOUCH.md
 python3 -I $T/check_links.py . instructions/frontend/TOUCH.md
 python3 -I $T/coverage.py ~/Work/TOUCH_EXPERIENCE.md .
@@ -435,7 +435,7 @@ In the `text` contract block, after line 1541, `- non-drag alternative`, insert:
 - [ ] **Step 6: Verify**
 
 ```bash
-T=/private/tmp/claude-501/-Users-vijaikalyan-Work-pvk2007-instructions/9059815a-a054-4e38-aef2-b4bda2a228a9/scratchpad
+T=${TMPDIR:-/tmp}/touch-guidance-tools
 python3 -I $T/check_links.py . instructions/UI_UX.md instructions/UI_UX_COMPONENTS.md instructions/frontend/TOUCH.md
 python3 -I $T/coverage.py ~/Work/TOUCH_EXPERIENCE.md .
 file instructions/UI_UX.md instructions/UI_UX_COMPONENTS.md
@@ -505,7 +505,7 @@ path.write_bytes(text.encode('cp1252'))
 The second edit adds the touch bullet to section 3.2, UI Interaction Patterns, after its panning and zooming list.
 
 ```bash
-T=/private/tmp/claude-501/-Users-vijaikalyan-Work-pvk2007-instructions/9059815a-a054-4e38-aef2-b4bda2a228a9/scratchpad
+T=${TMPDIR:-/tmp}/touch-guidance-tools
 python3 -I $T/edit_frontend.py
 file instructions/frontend/FRONTEND.md
 git diff --numstat -- instructions/frontend/FRONTEND.md
@@ -565,7 +565,7 @@ Open the canvas for a viewer in the `view` interaction mode from [TOUCH.md](fron
 - [ ] **Step 7: Verify**
 
 ```bash
-T=/private/tmp/claude-501/-Users-vijaikalyan-Work-pvk2007-instructions/9059815a-a054-4e38-aef2-b4bda2a228a9/scratchpad
+T=${TMPDIR:-/tmp}/touch-guidance-tools
 python3 -I $T/check_links.py . instructions/frontend/KEYBOARD.md instructions/frontend/FRONTEND.md \
   instructions/WORKFLOW.md instructions/README.md instructions/browser-extensions/BROWSER_EXTENSIONS.md \
   instructions/ACCESS_CONTROL.md instructions/frontend/TOUCH.md instructions/UI_UX.md instructions/UI_UX_COMPONENTS.md

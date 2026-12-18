@@ -216,10 +216,12 @@
     "73c19b2f14de0ff869fa4021ad3d202e93a19eb0e2ff7aef594abd4affe69c95"
   ],
   "instructions/maintenance/touch-guidance-plan.md": [
+    "4519f1f3a2a91a30e765448f4cc7dc7cc121dbe34efce6bc1f92b2fef3ae10f9",
     "8b570ff354f77e625cc81b65dbe949029b4e9569eb0fa47835cb75c6bca81a7c"
   ],
   "instructions/maintenance/touch-guidance-review.md": [
-    "1474fc68db5712bbb33d28553029c4b9906864dae8fc7094be9a2057a9d463dd"
+    "1474fc68db5712bbb33d28553029c4b9906864dae8fc7094be9a2057a9d463dd",
+    "e35bf947d44be64ae9cc7f9452d0081f206dc85fcbae1614fd82695875e18174"
   ],
   "instructions/maintenance/ui-ux-and-java-saas-audit.md": [
     "210d69362b347c5c42ae9a5a3c69b5209e3cea2def2a8cbbff17f9e858d14cd3"
