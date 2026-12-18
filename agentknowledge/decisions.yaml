@@ -196,3 +196,19 @@
     - scripts/browser_profile.py
     - scripts/configure_instructions.py
     - instructions/REPO.md
+
+- id: ADR-012
+  title: Keep pointer invariants in UI_UX.md and browser gesture tables in TOUCH.md
+  date: 2026-12-18
+  status: Accepted
+  context: >-
+    The owner requested folding a touch and pointer experience specification into the shared guides.
+    The four pointer invariants apply on all platforms and belong with the common UI baseline.
+    Browser gesture meanings, thresholds, and Pointer Events rules mirror the keyboard registry.
+    Browser targets are mandatory: 44 CSS pixels on coarse pointers and 24 on fine pointers.
+    Hover styles apply only where hover exists. pointerBindings remains an optional proposal.
+    Project audit facts stay at their source.
+  files:
+    - instructions/frontend/TOUCH.md
+    - instructions/UI_UX.md
+    - instructions/frontend/FRONTEND.md

@@ -974,3 +974,20 @@ Response: Added UI-only F5 Back and F6 Next, with session drafts and existing fi
 User: I found some more issues. In multiple places such as tagret language selection, target platform selection etc. you ask for a comman separated free form input. Since this repository only supports specific languages and target platforms, best to present selection relevant options instead. That means, for example, if the target platforms are iOS, iPadOS and macOS, the target languages may present Swift along with TypeScript, HTML, CSS & SCSS (since those are common for websites). If tools is picked, then expanding to present Python or Go is useful.
 
 Response: Replaced language and platform name entry with supported selection lists in UI and plain interviews. Native apps, CLI tools, and generated SDKs choose platforms before contextual source languages. Extensions choose individual script, markup, and stylesheet languages. Existing unlisted facts can be retained explicitly. Platform edits rebuild language checkboxes. Manual and JSON validation remains available, and local targets include the shared catalog. Regression tests and a real ncurses checkbox trial verify the changes.
+
+
+## 18 December 2026: touch and pointer guidance
+
+User: There are additional UI experience and touch experience and language instructions that are stored in ~/Work/. There are LANDUAGE.md and UI_EXPERIENCE.md and TOUCH_EXPERIENCE.md. Have we folded the instructions within them into this repository as appropriate?
+
+User: check if the instructions about touch are already coveredin ui or ui experience already just in case before folding it in.
+
+Response: LANGUAGE.md and UI_EXPERIENCE.md are already folded into LANGUAGE.md, UI_UX.md, and UI_UX_COMPONENTS.md. TOUCH_EXPERIENCE.md is not folded. UI_UX.md covers only its principles: no core task needs drag, hover, or a precise pointer, drag alternatives, 44-pixel targets, and hover alternatives. Gesture meanings, thresholds, interaction modes, and Pointer Events rules are absent.
+
+User: Makes sense. So don't do anything about UI_EXPERIENCE.md and LANGUAGE.md. Plan out how ew will fold TOUCH_EXPERIENCE.md in.
+
+Response: Wrote instructions/maintenance/touch-guidance-plan.md. The owner chose mandatory 44 and 24 pixel targets, pointerBindings as a marked proposal, and pointer invariants in UI_UX.md for all platforms.
+
+User: do it inline, but instead of committing and pushing directly, raise a PR so I can review teh diff.
+
+Response: Added instructions/frontend/TOUCH.md, pointer invariants and the target-size policy in UI_UX.md, and routing links. Source project facts remain at their source. Tests, link checks, and the coverage check pass. Opened a pull request for review instead of merging.

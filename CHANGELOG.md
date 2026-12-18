@@ -11,6 +11,13 @@ Created: 2026
 
 # Changelog
 
+## 18 December 2026: touch and pointer gesture registry
+
+- Added a browser touch, mouse, trackpad, and pen gesture registry beside the keyboard registry.
+- Added four pointer invariants to the shared UI guide for all platforms.
+- Required browser targets of 44 pixels on coarse pointers and 24 pixels on fine pointers.
+- Limited hover styles to devices that support hover.
+
 ## 23 October 2026: contextual platform and language selection
 
 - Replaced free-text language and platform prompts with relevant selection lists in UI and plain interviews.
