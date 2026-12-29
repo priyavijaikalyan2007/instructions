@@ -68,7 +68,7 @@ Use the [profile selector](#profile-selector) to interview or update the same pr
 ### Selection contract
 
 Components use unique identifiers and an Enabled checkbox. Unchecked components do not select guides.
-Targets are backend, frontend, saas, tools, apps, websites, static-assets, sdks, documentation, google-workspace, and browser-extensions.
+Targets are backend, frontend, saas, tools, apps, websites, static-assets, sdks, documentation, google-workspace, browser-extensions, creative-assets, and strategy.
 Use the target and language tables in WORKFLOW.md to resolve those names to generic guides.
 
 Intersect enabled component paths with the files and behavior changed by the task.
@@ -148,6 +148,8 @@ Different component types can share a product name without sharing a build or de
 | Generated API clients | `src/sdk/<api-name>/` | [SDKs](sdk/SDKs.md#recommended-source-layout) |
 | CLI application or plugin | `src/tool/<tool-name>/` | [Tools](tools/TOOLS.md#tool-layouts) |
 | Workspace or browser extension | `src/extensions/<ecosystem>/<extension-name>/` | [Workspace](google-workspace/GOOGLE_WORKSPACE.md#recommended-source-layout), [browser](browser-extensions/BROWSER_EXTENSIONS.md#recommended-source-layout) |
+| Creative asset collection | `src/assets/<collection-name>/` | [Creative assets](creative-assets/CREATIVE_ASSETS.md#recommended-source-layout) |
+| Strategy and research | Root `discussions/`, `research/`, `analysis/`, and `references/` | [Strategy](strategy/STRATEGY.md#recommended-layout) |
 | Deliberately reusable library | `src/library/<library-name>/` | [Component libraries](static-assets/STATIC_ASSETS.md#component-library-layout) |
 
 Types describe component responsibility. They do not enable every language or instruction associated with that type.
@@ -290,9 +292,13 @@ The interview starts with these product categories:
 | 6 | CLI tools | Command-line tools and plugins |
 | 7 | Google Workspace Extensions | Workspace or Editor add-ons for selected host applications |
 | 8 | Browser Extensions | Packaged extensions for selected browsers and operating systems |
+| 9 | Creative Assets | Briefs, prompts, Python and Shell tools, Homebrew tools, and reviewed media |
+| 10 | Strategy and Research | Discussions, research, analysis, and decision records, without source code |
 
 Combine compatible choices in one repository. For example, 1, 5, 6 selects a SaaS, public website, and CLI tools.
 Choose only one of 1, 2, and 3 because those categories overlap.
+Choices 9 and 10 combine with any other choice.
+When Strategy and Research is the only enabled part, or is combined only with documentation, AGENTS.md lists the record and writing guides instead of the coding guides.
 SaaS describes the product composition. Backend means server-side work. Frontend means the browser UI in this profile.
 The interview selects the underlying guide targets automatically rather than asking for internal target codes.
 These choices configure instruction scope. They do not create application structure or change its architecture.
@@ -340,13 +346,15 @@ These references do not mean that compiled JavaScript or CSS must be selected as
 | Native Apple app | Swift and the web languages used within that component |
 | Android or ChromeOS app | Java and the web languages used within that component |
 | CLI tools | Python, Go, Rust, C#, Java, JavaScript, TypeScript, Shell. Swift is also available for macOS or Linux. |
+| Creative assets | Python, Shell, JavaScript, TypeScript. Python and Shell are the defaults. |
+| Strategy and research | None. The part has no source code. |
 | Generated SDKs | C#, Java, Go, Python, Rust, JavaScript, TypeScript. Swift is also available for Apple consumers. |
 | Apps Script custom HTML UI or browser extension | JavaScript, TypeScript, HTML, CSS, SCSS |
 | Apps Script host-rendered cards | JavaScript, TypeScript |
 
 Native app platforms include iOS, iPadOS, macOS, Android, and ChromeOS.
 Detailed native guidance covers Apple platforms. Android and ChromeOS selections retain the existing partial-coverage warning.
-CLI platforms include macOS, Linux, and Windows. SDK platforms describe the consumers, including browsers and servers.
+CLI platforms include macOS, Linux, and Windows. Creative asset platforms include macOS and Linux, where Homebrew runs. SDK platforms describe the consumers, including browsers and servers.
 Language choices identify available instruction coverage. They do not verify framework compatibility or generator support.
 
 Existing values outside a menu receive a labeled Keep existing selection option.

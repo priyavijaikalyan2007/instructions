@@ -151,3 +151,10 @@ instructions/frontend/TOUCH.md is the browser pointer counterpart of KEYBOARD.md
 UI_UX.md owns the four pointer invariants for all platforms. TOUCH.md owns the browser thresholds.
 Source project facts from TOUCH_EXPERIENCE.md remain at their source. See touch-guidance-review.md.
 A double tap or double click on a pane divider toggles collapse. A collapsed pane returns to its earlier size.
+
+## 29 December 2026: creative asset and strategy product choices
+
+Choices 9 Creative Assets and 10 Strategy and Research select new target guides. See asset-and-strategy-templates-plan.md.
+A strategy-only profile routes to record and writing guides. Combined profiles keep the coding guides.
+Creative asset setup adds build, test, clean, run, and package placeholders and a Brewfile checklist item.
+The assets repository keeps its existing profile. Its owner can reconfigure it with choice 9.

@@ -110,6 +110,19 @@ class ProfileChoiceTests(unittest.TestCase):
         self.assertEqual(choices.language_options('sdks', ['iOS', 'browser']),
                          ['Swift', 'JavaScript', 'TypeScript', 'C#', 'Java', 'Go', 'Python', 'Rust'])
 
+    def test_creative_assets_offer_tool_languages_on_homebrew_platforms(self):
+        self.assertEqual(choices.PLATFORMS['creative-assets'], ['macOS', 'Linux'])
+        options = choices.language_options('creative-assets', ['macOS'])
+        self.assertEqual(options, ['Python', 'Shell', 'JavaScript', 'TypeScript'])
+        self.assertTrue(all(language.lower() in choices.LANGUAGE_GUIDES for language in options))
+        with patch('builtins.input', return_value=''), patch('sys.stdout', new_callable=io.StringIO):
+            self.assertEqual(choices.select_languages('creative-assets', ['macOS'], ''), ['Python', 'Shell'])
+
+    def test_strategy_has_no_platform_question(self):
+        with patch('builtins.input') as ask, patch('sys.stdout', new_callable=io.StringIO):
+            self.assertEqual(choices.select_platforms('strategy', ''), ['none'])
+        ask.assert_not_called()
+
     def test_fixed_browser_components_do_not_ask_for_operating_systems(self):
         with patch('builtins.input') as ask, patch('sys.stdout', new_callable=io.StringIO):
             self.assertEqual(choices.select_platforms('static-assets', ''), ['browser'])

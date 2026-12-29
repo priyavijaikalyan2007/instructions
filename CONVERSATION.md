@@ -995,3 +995,14 @@ Response: Added instructions/frontend/TOUCH.md, pointer invariants and the targe
 User: I think double clcking a pane divider collapses or expands it to what it was before
 
 Response: TOUCH.md and MASTER_COMPONENT_LIST.md now agree. A double tap or double click on a divider collapses the pane. The next one restores the size the pane had before. The review record marks the conflict resolved.
+
+
+## 29 December 2026: creative asset and strategy product choices
+
+User: ok. when setting up a new repo, I found a problem. This new repo does not fit any of our templates. It's a straightforward repository for creative asset generation. So it uses mostly Python, Shell scripts, Markdown and configuraiton files if needed. It might use lots of tools that need to be installed using homebrew. I don't think we have a template for that. This repository is at ~/Work/pvk2007/assets. Then, I also needed a new repository for strategy discusions. The output is mostly markdown. There is no language or shell script or anything here. Likely just PDFs, markdonws, docs, sheets, etc. I think we need a minimal template for that focusing only on language and coding agnet roles. Can we add these two templates now please?
+
+Response: Asked four design questions. The owner chose a dedicated creative asset guide, a Brewfile that scripts check but never install from, and free combination of both choices. For strategy, the owner chose the language, role, workflow, and copyright header guides. Strategy work also keeps the same conversation, history, decision, and knowledge records as coding work.
+
+User: lgtm.
+
+Response: Added choices 9 Creative Assets and 10 Strategy and Research, with instructions/creative-assets/CREATIVE_ASSETS.md and instructions/strategy/STRATEGY.md. A strategy-only profile routes to WORKFLOW.md, LANGUAGE.md, COPYRIGHT_HEADER.md, KNOWLEDGE_ARCHITECTURE.md, and STRATEGY.md. Combined profiles keep the coding guides. Creative asset setup adds tool placeholders and a Brewfile checklist item. Strategy setup adds no operation scripts. The assets repository was not changed.

@@ -31,14 +31,16 @@ WEB_LANGUAGES = SCRIPT_LANGUAGES + ['HTML', 'CSS', 'SCSS']
 SERVICE_LANGUAGES = ['C#', 'Java', 'Go', 'Rust', 'Python', 'JavaScript', 'TypeScript', 'SQL', 'Shell']
 TOOL_LANGUAGES = ['Python', 'Go', 'Rust', 'C#', 'Java', 'JavaScript', 'TypeScript', 'Shell']
 SDK_LANGUAGES = ['C#', 'Java', 'Go', 'Python', 'Rust']
+ASSET_LANGUAGES = ['Python', 'Shell', 'JavaScript', 'TypeScript']
 APPLE_PLATFORMS = {'iOS', 'iPadOS', 'macOS'}
 PLATFORMS = {
     'apps': ['iOS', 'iPadOS', 'macOS', 'Android', 'ChromeOS'],
     'tools': ['macOS', 'Linux', 'Windows'],
+    'creative-assets': ['macOS', 'Linux'],
     'sdks': ['browser', 'iOS', 'iPadOS', 'macOS', 'Android', 'ChromeOS', 'Linux', 'Windows', 'server'],
 }
 FIXED_PLATFORMS = {'backend': 'server', 'frontend': 'browser', 'websites': 'browser',
-                   'static-assets': 'browser', 'documentation': 'none'}
+                   'static-assets': 'browser', 'documentation': 'none', 'strategy': 'none'}
 
 
 def language_values(value: str) -> list[str]:
@@ -124,6 +126,8 @@ def language_options(role: str, platforms: list[str]) -> list[str]:
         return WEB_LANGUAGES
     if role == 'workspace-cards':
         return SCRIPT_LANGUAGES
+    if role == 'creative-assets':
+        return ASSET_LANGUAGES
     return ['C#', 'Swift', 'Go', 'Rust', 'Java', 'Python', *WEB_LANGUAGES, 'SQL', 'Shell', 'Apps Script']
 
 
@@ -139,7 +143,7 @@ def select_languages(role: str, platforms: list[str], current: str) -> list[str]
     print('Selected platforms: ' + (', '.join(platforms) or 'host-managed runtime'))
     scripted = role in {'workspace-html', 'workspace-cards', 'browser-extensions'}
     defaults = ['JavaScript', 'HTML', 'CSS'] if scripted and role != 'workspace-cards' else ['JavaScript']
-    defaults = defaults if scripted else []
+    defaults = defaults if scripted else (['Python', 'Shell'] if role == 'creative-assets' else [])
     while True:
         result = select_supported('Source languages', options, existing, defaults)
         executable = {'JavaScript', 'TypeScript', 'Apps Script', 'Google Apps Script'}

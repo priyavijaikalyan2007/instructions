@@ -37,7 +37,11 @@ EXTRA_ACTIONS = {'backend': {'run', 'smoke', 'deploy', 'monitor', 'logs', 'migra
                  'frontend': {'run', 'smoke'}, 'websites': {'run', 'smoke', 'deploy'},
                  'google-workspace': {'package', 'deploy', 'smoke'},
                  'browser-extensions': {'package', 'deploy', 'smoke'},
-                 'apps': {'run', 'package'}, 'tools': {'run', 'package'}, 'sdks': {'package'}}
+                 'apps': {'run', 'package'}, 'tools': {'run', 'package'}, 'sdks': {'package'},
+                 'creative-assets': {'run', 'package'}}
+# Targets without source code need no operation entry points.
+NO_CODE_TARGETS = {'documentation', 'strategy'}
+BREWFILE_STEP = ('Brewfile', 'Declare Homebrew tools. build.sh and test.sh run brew bundle check before work.')
 
 
 def selected_targets(profile: str) -> set[str]:
@@ -55,7 +59,7 @@ def selected_targets(profile: str) -> set[str]:
 
 def selected_actions(targets: set[str]) -> list[str]:
     """Add operation entry points by selected behavior without choosing a cloud or build tool."""
-    if not targets - {'documentation'}:
+    if not targets - NO_CODE_TARGETS:
         return []
     actions = {'build', 'test', 'clean'}
     for target in targets:
@@ -85,7 +89,7 @@ def operation_script(action: str, backend: bool, project: str) -> bytes:
     return text.encode()
 
 
-def readiness_steps(context_paths: dict, actions: list[str]) -> list[tuple[str, str]]:
+def readiness_steps(context_paths: dict, actions: list[str], targets: set[str] = frozenset()) -> list[tuple[str, str]]:
     """Name each project file and the decisions needed before real use."""
     paths = {template: path for path, template in context_paths.items()}
     steps = [('PROJECT_PROFILE.md', 'Confirm source paths, languages, delivery choices, and tool roles.'),
@@ -99,10 +103,13 @@ def readiness_steps(context_paths: dict, actions: list[str]) -> list[tuple[str, 
              ('THIRD_PARTY_NOTICES.md', 'Add project dependency notices and verify attribution.')]
     steps.extend((action + '.sh', ACTIONS[action] + ' Replace the TODO with verified commands.')
                  for action in actions)
+    if 'creative-assets' in targets:
+        steps.append(BREWFILE_STEP)
     return steps
 
 
-def setup_document(context_paths: dict, actions: list[str], backend: bool) -> bytes:
+def setup_document(context_paths: dict, actions: list[str], backend: bool,
+                   targets: set[str] = frozenset()) -> bytes:
     """Record a project-owned completion checklist rather than a claim that the setup is ready."""
     lines = ['<!--',
              'SPDX-FileCopyrightText: 2026 Priya Vijai Kalyan <priyavijai.kalyan2007@proton.me>',
@@ -111,7 +118,7 @@ def setup_document(context_paths: dict, actions: list[str], backend: bool) -> by
              '<!-- AGENT: Project-owned setup completion checklist. -->', '', '# Project setup checklist', '',
              'This setup selects instructions and creates placeholders. It does not build or deploy the product.',
              'Complete these items before treating the project as ready.', '', '## Files to complete', '']
-    for path, instruction in readiness_steps(context_paths, actions):
+    for path, instruction in readiness_steps(context_paths, actions, targets):
         lines.append(f'- [ ] `{path}`: {instruction}')
     lines += ['', '## Operation scripts', '', 'Run ./build.sh --help for usage when build.sh is present.',
               'Unimplemented operations log a TODO and exit with status 2. Help exits with status 0.',
@@ -138,13 +145,14 @@ def scaffolding_changes(root: Path, profile: str, context_paths: dict) -> dict[s
     changes = {action + '.sh': operation_script(action, backend, project.group(1) if project else root.name)
                for action in actions if not safe_path(root, action + '.sh').exists()}
     if not safe_path(root, 'SETUP.md').exists():
-        changes['SETUP.md'] = setup_document(context_paths, actions, backend)
+        changes['SETUP.md'] = setup_document(context_paths, actions, backend, targets)
     return changes
 
 
 def print_readiness(profile: str, context_paths: dict) -> None:
     """Keep completion work visible even when an owner preserves an existing checklist."""
     print('\nNext steps: complete these project files before real use:')
-    for path, instruction in readiness_steps(context_paths, selected_actions(selected_targets(profile))):
+    targets = selected_targets(profile)
+    for path, instruction in readiness_steps(context_paths, selected_actions(targets), targets):
         print(f'  {path}: {instruction}')
     print('  SETUP.md: Review the checklist and record completion. Setup has not verified a build or deployment.')

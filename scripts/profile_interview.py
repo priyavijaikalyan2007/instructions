@@ -33,6 +33,10 @@ PRODUCTS = {
           {"google-workspace"}),
     "8": ("Browser Extensions", "Extensions for Chrome, Safari, Firefox, or selected compatible browsers.",
           {"browser-extensions"}),
+    "9": ("Creative Assets", "Briefs, prompts, local Python and Shell tools, Homebrew tools, and reviewed media.",
+          {"creative-assets"}),
+    "10": ("Strategy and Research", "Discussions, research, and analysis in Markdown and documents. No source code.",
+           {"strategy"}),
 }
 PARTS = {
     "backend": ("Server backend", "APIs, data models, persistence, and service runtime.", "backend", ["backend"]),
@@ -47,6 +51,10 @@ PARTS = {
                          "workspace-extension", ["google-workspace"]),
     "browser-extensions": ("Browser extension", "Packaged browser UI, content scripts, and background events.",
                            "browser-extension", ["browser-extensions"]),
+    "creative-assets": ("Creative asset collection", "Briefs, prompts, generation tools, and reviewed media.",
+                        "creative-assets", ["creative-assets"]),
+    "strategy": ("Strategy workspace", "Discussions, research, analysis, references, and decision records.",
+                 "strategy", ["strategy"]),
     "documentation": ("Documentation", "Product or developer documentation and instruction files.",
                       "documentation", ["documentation"]),
     "static-assets": ("Static assets", "Shared bundles, styles, fonts, icons, and other browser assets.",
@@ -61,6 +69,8 @@ SOURCE_PATH_DEFAULTS = {
     "tools": "src/tool/administration",
     "google-workspace": "src/extensions/googleworkspace/markdown",
     "browser-extensions": "src/extensions/browser/markdown",
+    "creative-assets": "src/assets/library",
+    "strategy": "discussions, research, analysis, references",
     "documentation": "docs",
     "static-assets": "src/library/ui-components",
 }
@@ -117,6 +127,7 @@ def choose_products(is_new: bool) -> set[str] | None:
     print("The microservice choice includes no browser frontend or static assets.")
     print("Extensions can stand alone or combine with SaaS. Microsoft Office extensions are not included yet.")
     print("Combine compatible categories, such as 1, 5, 6 for a SaaS, public website, and CLI tools.")
+    print("Strategy and Research alone selects only writing, record, and knowledge guides.")
     if not is_new:
         print("Press Enter to keep the existing profile's enabled parts and SaaS relationships.")
     while True:
@@ -134,13 +145,15 @@ def new_part(role: str) -> dict:
     """Supply scope defaults only. Leave unknown project facts for the interview."""
     return {
         "enabled": False, "source_paths": "", "targets": ", ".join(PARTS[role][3]), "languages": "",
-        "platforms": "", "saas_client": "no", "sdk_component": "none", "deployment": "",
+        "platforms": "", "saas_client": "no", "sdk_component": "none",
+        "deployment": "none" if role == "strategy" else "",
     }
 
 
 def fill_scope_defaults(values: dict, role: str) -> None:
     """Fill fixed platform roles without assuming source languages, paths, or delivery facts."""
-    fixed_platform = {"backend": "server", "frontend": "browser", "websites": "browser", "documentation": "none"}
+    fixed_platform = {"backend": "server", "frontend": "browser", "websites": "browser", "documentation": "none",
+                      "strategy": "none"}
     for key in ["platforms", "saas_client", "sdk_component"]:
         value = values.get(key, "")
         if not value or "<" in value:
@@ -356,7 +369,7 @@ def configure_component(identifier: str, values: dict, root: Path, bootstrap: bo
         return changes
     changes.update(ask_source_paths(root, values, role, bootstrap))
     changes["platforms"] = select_platforms(role, values.get("platforms", ""))
-    if role != "documentation":
+    if role not in {"documentation", "strategy"}:
         changes["languages"] = select_languages(role, changes["platforms"], values.get("languages", ""))
     else:
         changes["languages"] = values_list(values.get("languages", "none")) or ["none"]

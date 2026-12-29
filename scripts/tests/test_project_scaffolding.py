@@ -107,6 +107,28 @@ class ProjectScaffoldingTests(unittest.TestCase):
         for name in ['migrate.sh', 'runsql.sh', 'deploy.sh', 'monitor.sh', 'logs.sh']:
             self.assertFalse((self.root / name).exists(), name)
 
+    def test_creative_assets_add_tool_entry_points_and_a_brewfile_step(self):
+        self.component.update(source_paths=['src/assets/library'], source_folders=['src/assets/library'],
+                              targets=['creative-assets'], languages=['Python', 'Shell'], platforms=['macOS'],
+                              deployment='local tools')
+        result = self.run_cli('--apply')
+        self.assertEqual(result.returncode, 0, result.stderr)
+        for name in ['build.sh', 'test.sh', 'clean.sh', 'run.sh', 'package.sh']:
+            self.assertTrue((self.root / name).is_file(), name)
+        for name in ['deploy.sh', 'migrate.sh', 'runsql.sh', 'Brewfile']:
+            self.assertFalse((self.root / name).exists(), name)
+        self.assertIn('`Brewfile`: Declare Homebrew tools.', (self.root / 'SETUP.md').read_text())
+
+    def test_strategy_creates_no_operation_scripts(self):
+        self.component.update(source_paths=['research'], source_folders=['research'], targets=['strategy'],
+                              languages=['none'], platforms=['none'], deployment='none')
+        result = self.run_cli('--apply')
+        self.assertEqual(result.returncode, 0, result.stderr)
+        for name in ['build.sh', 'test.sh', 'clean.sh', 'run.sh', 'package.sh']:
+            self.assertFalse((self.root / name).exists(), name)
+        self.assertTrue((self.root / 'research').is_dir())
+        self.assertNotIn('Brewfile', (self.root / 'SETUP.md').read_text())
+
     def test_setup_checklist_cannot_overwrite_a_configured_facts_file(self):
         self.root.mkdir()
         template = SCRIPT.parents[1] / 'instructions/PROJECT_PROFILE_TEMPLATE.md'
