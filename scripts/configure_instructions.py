@@ -388,8 +388,9 @@ def validate_profile(root: Path, text: str) -> tuple[set, list]:
 
 
 def common_guides(guides: set[str]) -> set[str]:
-    """Drop coding guides only when strategy is the sole selected scope, so mixed repositories keep them."""
-    return RECORD_GUIDES if guides == {STRATEGY_GUIDE} else COMMON_GUIDES
+    """Drop coding guides only for strategy with no code parts, so mixed repositories keep them."""
+    no_code = STRATEGY_GUIDE in guides and guides <= {STRATEGY_GUIDE, TARGET_GUIDES["documentation"]}
+    return RECORD_GUIDES if no_code else COMMON_GUIDES
 
 
 def routing_block(guides: set[str]) -> str:
@@ -640,7 +641,8 @@ def report_selection(guides: set[str], warnings: list[str]) -> None:
 
 def validate_selected_guides(root: Path, guides: set[str], changes: dict) -> None:
     """Require selected files either on disk or in the validated installation plan."""
-    for guide in sorted(guides | COMMON_GUIDES | {"AIML_SECURITY.md", "SECRET_HANDLING.md", "AGENT_ROLES.md"}):
+    for guide in sorted(guides | COMMON_GUIDES | RECORD_GUIDES | {"AIML_SECURITY.md", "SECRET_HANDLING.md",
+                                                                   "AGENT_ROLES.md"}):
         relative = "instructions/" + guide
         if relative not in changes and not safe_path(root, relative).is_file():
             raise ValueError(f"Missing selected guide: {relative}")

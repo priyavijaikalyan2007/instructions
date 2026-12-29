@@ -27,7 +27,7 @@ A strategy-only profile routes to a short records-and-writing guide set instead 
 | Strategy guidance | New guide: `instructions/strategy/STRATEGY.md`, target `strategy`. |
 | Strategy routing | WORKFLOW.md, LANGUAGE.md, COPYRIGHT_HEADER.md, KNOWLEDGE_ARCHITECTURE.md, STRATEGY.md, and the existing role and secret-handling links. |
 | Strategy records | The same conversation, history, decision, knowledge, status, and changelog model as coding repositories. |
-| Combinations | Both choices combine freely. The short guide set applies only when strategy is the only enabled part. |
+| Combinations | Both choices combine freely. The short guide set applies when strategy is enabled with no part other than documentation. |
 | Existing repositories | Make no change outside this repository. Owners can reconfigure with the new choices. |
 
 ## Interview contract
@@ -43,10 +43,10 @@ Strategy delivery defaults to `none`. The existing choices 1 to 8 keep their num
 
 - [ ] Write the two target guides in UTF-8 with the standard header and AGENT line.
 - [ ] Add the products, parts, defaults, platforms, and languages to `scripts/profile_interview.py` and `scripts/profile_choices.py`.
-- [ ] Map the targets in `scripts/configure_instructions.py`. Select the short common set for a strategy-only profile.
+- [ ] Map the targets in `scripts/configure_instructions.py`. Select the short common set for strategy without code.
 - [ ] Add creative asset placeholders and the Brewfile checklist item in `scripts/project_scaffolding.py`. Strategy creates no operation scripts.
 - [ ] Add tests for menus, routing, guide selection, and placeholders. Run the full suite.
-- [ ] Update PROJECT_PROFILE_TEMPLATE.md, REPO.md, WORKFLOW.md, and both README indexes.
+- [ ] Update PROJECT_PROFILE_TEMPLATE.md, PROJECT_SCAFFOLDING.md, REPO.md, WORKFLOW.md, and instructions/README.md.
 - [ ] Record the change in CHANGELOG.md, CONVERSATION.md, history.jsonl, decisions.yaml, and the status file. Regenerate the template baseline.
 
 ## Verification

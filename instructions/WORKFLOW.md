@@ -216,7 +216,7 @@ consistent, thoughtful and complete end to end experience.
 Profile choices never remove these shared obligations. Apply each requirement to the work it describes.
 The root managed block summarizes selected guides. This workflow retains the full common requirements.
 Read the configured additional-instructions file before every task, including documentation-only work.
-A strategy-only profile has no code, so the code requirements below have nothing to apply to.
+A strategy profile without code components has no code, so the code requirements below have nothing to apply to.
 Its knowledge base, history, changelog, and CONVERSATION.md requirements still apply in full.
 
 - Use instructions/LANGUAGE.md for writing style. Use only the programming-language guides selected above for code conventions.

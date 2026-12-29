@@ -473,7 +473,7 @@ Use the common baseline too. A Brewfile declares Homebrew tools. Setup and agent
     └── SECRET_HANDLING.md          [confidential material or credentials]
 ```
 
-A strategy-only profile replaces the coding guides of the common baseline with this tree.
+A strategy-only profile replaces the coding guides of the common baseline with this tree. Adding documentation keeps this tree.
 Combined with other choices, the common baseline applies to the code components.
 
 ### Author review

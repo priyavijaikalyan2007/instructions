@@ -22,14 +22,16 @@ Changing a profile can add missing scripts. Setup never deletes existing scripts
 
 | Enabled target | Root operation placeholders |
 | --- | --- |
-| Any application, service, extension, website, SDK, or tool | build.sh, test.sh, clean.sh |
+| Any application, service, extension, website, SDK, tool, or creative asset collection | build.sh, test.sh, clean.sh |
 | Backend or SaaS | run.sh, smoke.sh, deploy.sh, monitor.sh, logs.sh, migrate.sh, runsql.sh |
 | Browser frontend | run.sh, smoke.sh |
 | Static website | run.sh, smoke.sh, deploy.sh |
 | Google Workspace or browser extension | package.sh, deploy.sh, smoke.sh |
-| Native application or CLI tool | run.sh, package.sh |
+| Native application, CLI tool, or creative asset collection | run.sh, package.sh |
 | Generated SDK | package.sh |
-| Documentation only | No application-operation placeholders |
+| Documentation or strategy only | No application-operation placeholders |
+
+A creative asset collection also adds a SETUP.md item for its Brewfile. Setup does not create the Brewfile.
 
 Combined profiles use the union of the applicable scripts.
 Root scripts act as entry points for the monolithic repository. Delegate actual work to configured component commands when appropriate.

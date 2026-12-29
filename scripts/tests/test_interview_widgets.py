@@ -56,6 +56,9 @@ class InterviewWidgetTests(unittest.TestCase):
         lines = ['Choose products:', '  1. SaaS: Webapp', '  6. CLI tools: Command-line programs']
         self.assertEqual(menu_options(lines, 'Product numbers: '), [('1', 'SaaS: Webapp'),
                                                                   ('6', 'CLI tools: Command-line programs')])
+        two_digit = menu_options(['  9. Creative Assets: Briefs', '  10. Strategy and Research: Notes'],
+                                 'Product numbers: ')
+        self.assertEqual(two_digit, [('9', 'Creative Assets: Briefs'), ('10', 'Strategy and Research: Notes')])
         self.assertEqual(menu_options([], 'Apply these changes? [no]: '), [('yes', 'Yes'), ('no', 'No')])
         self.assertEqual(menu_options(lines, 'Source paths [required]: '), [])
         self.assertEqual(menu_options(lines, 'Project notes [no]: '), [])

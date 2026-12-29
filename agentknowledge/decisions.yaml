@@ -221,7 +221,7 @@
     Two new repositories fit no product choice: creative asset generation and strategy discussion.
     Creative Assets gets its own target guide. A root Brewfile declares Homebrew tools, scripts check them,
     and agents install nothing without approval. Strategy and Research has no source code.
-    When it is the only enabled part, AGENTS.md lists WORKFLOW.md, LANGUAGE.md, COPYRIGHT_HEADER.md,
+    When it is enabled with no part other than documentation, AGENTS.md lists WORKFLOW.md, LANGUAGE.md, COPYRIGHT_HEADER.md,
     KNOWLEDGE_ARCHITECTURE.md, and STRATEGY.md instead of the coding guides. The owner required the same
     conversation, history, decision, and knowledge records as coding repositories. Both choices combine freely.
     Combined profiles keep the coding guides.

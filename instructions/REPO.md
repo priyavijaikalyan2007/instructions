@@ -298,7 +298,7 @@ The interview starts with these product categories:
 Combine compatible choices in one repository. For example, 1, 5, 6 selects a SaaS, public website, and CLI tools.
 Choose only one of 1, 2, and 3 because those categories overlap.
 Choices 9 and 10 combine with any other choice.
-When Strategy and Research is the only enabled part, AGENTS.md lists the record and writing guides instead of the coding guides.
+When Strategy and Research is the only enabled part, or is combined only with documentation, AGENTS.md lists the record and writing guides instead of the coding guides.
 SaaS describes the product composition. Backend means server-side work. Frontend means the browser UI in this profile.
 The interview selects the underlying guide targets automatically rather than asking for internal target codes.
 These choices configure instruction scope. They do not create application structure or change its architecture.

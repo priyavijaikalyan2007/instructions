@@ -399,6 +399,15 @@ class ConfigureInstructionsTests(unittest.TestCase):
         self.assertIn("This profile has no source code.", agents)
         self.assertEqual(self.run_cli(None, "--check").returncode, 0)
 
+    def test_strategy_with_documentation_still_omits_coding_guides(self):
+        docs = dict(self.strategy_component(), targets=["documentation"])
+        result = self.run_cli({"components": {"strategy": self.strategy_component(), "documentation": docs}},
+                              "--apply")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        agents = (self.root / "AGENTS.md").read_text()
+        self.assertIn("instructions/DOCUMENTATION.md", agents)
+        self.assertNotIn("instructions/CODE_COMPLETE.md", agents)
+
     def test_strategy_combined_with_code_keeps_common_guides(self):
         tool = {"enabled": True, "source_paths": ["src"], "targets": ["tools"], "languages": ["Python"],
                 "platforms": ["macOS"], "saas_client": False, "sdk_component": "none", "deployment": "CLI"}
