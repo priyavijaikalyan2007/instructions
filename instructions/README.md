@@ -88,6 +88,8 @@ The target guides contain existing instructions and links to existing topic guid
 | Static assets | [STATIC_ASSETS.md](static-assets/STATIC_ASSETS.md) | Compilation, bundles, component-library distribution, CDN delivery, and static hosting |
 | Google Workspace extensions | [GOOGLE_WORKSPACE.md](google-workspace/GOOGLE_WORKSPACE.md) | Workspace and Editor add-ons, host authorization, document changes, and distribution |
 | Browser extensions | [BROWSER_EXTENSIONS.md](browser-extensions/BROWSER_EXTENSIONS.md) | Browser permissions, messaging, background lifecycle, packaging, and SaaS clients |
+| Creative assets | [CREATIVE_ASSETS.md](creative-assets/CREATIVE_ASSETS.md) | Briefs, prompts, Homebrew tools, generation provenance, media review, and publication |
+| Strategy and research | [STRATEGY.md](strategy/STRATEGY.md) | Discussions, research, analysis, evidence, decision records, and confidentiality, without source code |
 | SDKs | [SDKs.md](sdk/SDKs.md) | Index to existing OpenAPI contracts and language conventions |
 
 A web application can combine C#/Java backend guidance and TypeScript/HTML frontend guidance.
@@ -152,6 +154,7 @@ src/
         googleworkspace/<extension-name>/
         browser/<extension-name>/
     tool/<tool-name>/
+    assets/<collection-name>/
     library/<library-name>/
 test/                              Tests spanning components
 ```
@@ -431,6 +434,47 @@ instructions/
 
 Use the common baseline too. Browser-specific manifests and packaging select the supported browsers, not unrelated application targets.
 Microsoft Office extension guidance is deferred.
+
+### Creative assets
+
+```text
+instructions/
+├── creative-assets/
+│   └── CREATIVE_ASSETS.md
+├── python/PYTHON.md                [Python tools]
+├── shell/SHELL.md                  [Shell entry points and BATS tests]
+├── tools/TOOLS.md                  [command-line behavior of local tools]
+├── javascript/JAVASCRIPT.md        [JavaScript or TypeScript tools]
+├── typescript/TYPESCRIPT.md        [TypeScript source]
+├── AIML_SECURITY.md                [local or hosted model use]
+├── SECRET_HANDLING.md              [provider credentials]
+└── static-assets/STATIC_ASSETS.md  [publishing selected files as static assets]
+```
+
+Use the common baseline too. A Brewfile declares Homebrew tools. Setup and agents check them and install nothing without approval.
+
+### Strategy and research
+
+```text
+.
+├── AGENTS.md
+├── PROJECT_PROFILE.md
+├── PROJECT.md / ADDITIONAL.md
+├── CONVERSATION.md / CHANGELOG.md
+├── agentknowledge/                 Concepts, decisions, entities, and append-only history
+├── specs/<workstream>.status.md
+└── instructions/
+    ├── WORKFLOW.md                 Session records and history rules
+    ├── AGENT_ROLES.md
+    ├── LANGUAGE.md
+    ├── COPYRIGHT_HEADER.md
+    ├── KNOWLEDGE_ARCHITECTURE.md
+    ├── strategy/STRATEGY.md
+    └── SECRET_HANDLING.md          [confidential material or credentials]
+```
+
+A strategy-only profile replaces the coding guides of the common baseline with this tree.
+Combined with other choices, the common baseline applies to the code components.
 
 ### Author review
 

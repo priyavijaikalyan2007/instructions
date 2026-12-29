@@ -57,6 +57,8 @@ Read the sections that apply to the changed behavior and the configured project 
 | Google Workspace or Editor add-ons | [GOOGLE_WORKSPACE.md](google-workspace/GOOGLE_WORKSPACE.md) | Apps Script/JavaScript, TypeScript, or the configured HTTP runtime language |
 | Browser extensions for Chrome, Firefox, Safari, or compatible browsers | [BROWSER_EXTENSIONS.md](browser-extensions/BROWSER_EXTENSIONS.md) | TypeScript, JavaScript, HTML, CSS, and native wrapper code only when affected |
 | Documentation and published project information | [DOCUMENTATION.md](DOCUMENTATION.md) | Natural language, plus changed code-example languages |
+| Creative asset briefs, prompts, generation tools, Homebrew tools, and media review | [CREATIVE_ASSETS.md](creative-assets/CREATIVE_ASSETS.md) | Python, Shell, or the tools' actual language |
+| Strategic discussions, research, and analysis without source code | [STRATEGY.md](strategy/STRATEGY.md) | Natural language |
 
 For a reusable browser component library, combine frontend and static asset guidance.
 For a web application, packaging and serving may be combined or separate. The SaaS guide retains the existing combined examples.
@@ -214,6 +216,8 @@ consistent, thoughtful and complete end to end experience.
 Profile choices never remove these shared obligations. Apply each requirement to the work it describes.
 The root managed block summarizes selected guides. This workflow retains the full common requirements.
 Read the configured additional-instructions file before every task, including documentation-only work.
+A strategy-only profile has no code, so the code requirements below have nothing to apply to.
+Its knowledge base, history, changelog, and CONVERSATION.md requirements still apply in full.
 
 - Use instructions/LANGUAGE.md for writing style. Use only the programming-language guides selected above for code conventions.
 - You must utilize the navigation markers defined in [MARKERS.md](MARKERS.md) in all generated code.

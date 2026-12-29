@@ -372,6 +372,44 @@ class ConfigureInstructionsTests(unittest.TestCase):
         self.assertIn("- Source paths: src\n", (self.root / PROFILE).read_text())
         self.assertFalse((self.root / "src/app").exists())
 
+    def test_asset_and_strategy_products_offer_named_defaults(self):
+        cases = [("9", ["yes", "1,2", "", "local tools"], "src/assets/library"),
+                 ("10", ["yes", ""], "discussions, research, analysis, references")]
+        for category, details, expected in cases:
+            with self.subTest(category=category):
+                before = self.snapshot()
+                result = self.run_cli(None, input_text="\n".join([category, "", *details, "no"]) + "\n")
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertIn("- Source paths: " + expected, result.stdout)
+                self.assertEqual(self.snapshot(), before)
+
+    def strategy_component(self):
+        return {"enabled": True, "source_paths": ["src"], "targets": ["strategy"], "languages": ["none"],
+                "platforms": ["none"], "saas_client": False, "sdk_component": "none", "deployment": "none"}
+
+    def test_strategy_only_profile_routes_record_guides_without_coding_guides(self):
+        result = self.run_cli({"components": {"strategy": self.strategy_component()}}, "--apply")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        agents = (self.root / "AGENTS.md").read_text()
+        for guide in ["LANGUAGE.md", "COPYRIGHT_HEADER.md", "KNOWLEDGE_ARCHITECTURE.md", "strategy/STRATEGY.md",
+                      "AGENT_ROLES.md", "WORKFLOW.md", "SECRET_HANDLING.md"]:
+            self.assertIn("instructions/" + guide, agents)
+        for guide in ["CODE_COMPLETE.md", "TESTING.md", "LOGGING.md", "CODING_STYLE.md", "MARKERS.md"]:
+            self.assertNotIn("instructions/" + guide, agents)
+        self.assertIn("This profile has no source code.", agents)
+        self.assertEqual(self.run_cli(None, "--check").returncode, 0)
+
+    def test_strategy_combined_with_code_keeps_common_guides(self):
+        tool = {"enabled": True, "source_paths": ["src"], "targets": ["tools"], "languages": ["Python"],
+                "platforms": ["macOS"], "saas_client": False, "sdk_component": "none", "deployment": "CLI"}
+        answers = {"components": {"strategy": self.strategy_component(), "tool": tool}}
+        result = self.run_cli(answers, "--apply")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        agents = (self.root / "AGENTS.md").read_text()
+        for guide in ["CODE_COMPLETE.md", "TESTING.md", "strategy/STRATEGY.md", "tools/TOOLS.md"]:
+            self.assertIn("instructions/" + guide, agents)
+        self.assertNotIn("This profile has no source code.", agents)
+
     def test_product_menu_preserves_original_six_categories(self):
         answers = ["4", "src", "3", "1", "native application", "no"]
         result = self.run_cli(None, input_text="\n".join(answers) + "\n")
@@ -586,6 +624,9 @@ class ConfigureInstructionsTests(unittest.TestCase):
              {"website/WEBSITES.md", "static-assets/STATIC_ASSETS.md", "javascript/JAVASCRIPT.md",
              "html/HTML.md", "css/CSS.md"}),
             ("cli", False, {"command": (["tools"], ["Rust"])}, {"tools/TOOLS.md", "rust/RUST.md"}),
+            ("assets", False, {"media": (["creative-assets"], ["Python", "Shell"])},
+             {"creative-assets/CREATIVE_ASSETS.md", "python/PYTHON.md", "shell/SHELL.md"}),
+            ("strategy", False, {"notes": (["strategy"], ["none"])}, {"strategy/STRATEGY.md"}),
         ]
         for name, saas, scopes, expected in cases:
             with self.subTest(name=name):

@@ -50,6 +50,9 @@ COMMON_GUIDES = {
     "CODE_COMPLETE.md", "CODE_COMPLETE.checklist.md", "PRAGMATIC_PROGRAMMER.md",
     "PRAGMATIC_PROGRAMMER.checklist.md", "LITERATE_ERRORS.md",
 }
+STRATEGY_GUIDE = "strategy/STRATEGY.md"
+# A profile without source code keeps the record and writing rules but no coding guides.
+RECORD_GUIDES = {"WORKFLOW.md", "LANGUAGE.md", "COPYRIGHT_HEADER.md", "KNOWLEDGE_ARCHITECTURE.md"}
 FIELDS = {
     "source_paths": "Source paths", "targets": "Targets", "languages": "Languages", "platforms": "Platforms",
     "saas_client": "SaaS client", "sdk_component": "SDK component", "deployment": "Deployment",
@@ -65,6 +68,7 @@ TARGET_GUIDES = {
     "google-workspace": "google-workspace/GOOGLE_WORKSPACE.md",
     "browser-extensions": "browser-extensions/BROWSER_EXTENSIONS.md",
     "sdks": "sdk/SDKs.md", "documentation": "DOCUMENTATION.md",
+    "creative-assets": "creative-assets/CREATIVE_ASSETS.md", "strategy": STRATEGY_GUIDE,
 }
 IDENTIFIER = re.compile(r"[a-z][a-z0-9-]*\Z")
 
@@ -383,16 +387,25 @@ def validate_profile(root: Path, text: str) -> tuple[set, list]:
     return guides, warnings
 
 
+def common_guides(guides: set[str]) -> set[str]:
+    """Drop coding guides only when strategy is the sole selected scope, so mixed repositories keep them."""
+    return RECORD_GUIDES if guides == {STRATEGY_GUIDE} else COMMON_GUIDES
+
+
 def routing_block(guides: set[str]) -> str:
     """Derive scope links from the profile while keeping common and conditional obligations explicit."""
+    common = common_guides(guides)
+    heading = "Common requirements apply in every profile. Read the relevant task sections:"
+    if common == RECORD_GUIDES:
+        heading = "This profile has no source code. These record and writing requirements apply:"
     lines = [START,
              "Read [the shared workflow](instructions/WORKFLOW.md) before planning or editing.",
              "Read `PROJECT_PROFILE.md` and its configured facts and additional instructions.",
              "The profile is authoritative. Regenerate this block after changing its selections.",
              "Use its tool-role assignments with [shared role definitions](instructions/AGENT_ROLES.md).",
              "",
-             "Common requirements apply in every profile. Read the relevant task sections:", ""]
-    lines.extend(f"- [{name}](instructions/{name})" for name in sorted(COMMON_GUIDES - {"WORKFLOW.md"}))
+             heading, ""]
+    lines.extend(f"- [{name}](instructions/{name})" for name in sorted(common - {"WORKFLOW.md"}))
     lines.extend(["", "Enabled target and language guides. Read only those affected by the task:", ""])
     lines.extend(f"- [{name}](instructions/{name})" for name in sorted(guides))
     if not guides:

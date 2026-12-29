@@ -148,6 +148,28 @@ Keep Source state: planned explicit for absent paths. Do not enable future compo
 - SDK component: none
 - Deployment: `<unpacked test extension, browser store packages, or Safari app distribution>`
 
+### creative-assets
+
+- [ ] Enabled
+- Source paths: `<collection briefs, prompts, tools, configuration, and retained output paths>`
+- Targets: creative-assets
+- Languages: `<Python, Shell, or the actual tool languages>`
+- Platforms: `<macOS, Linux, or actual platforms>`
+- SaaS client: no
+- SDK component: none
+- Deployment: `<local tools, static asset release, or configured mode>`
+
+### strategy
+
+- [ ] Enabled
+- Source paths: `<discussion, research, analysis, and reference paths>`
+- Targets: strategy
+- Languages: none
+- Platforms: none
+- SaaS client: no
+- SDK component: none
+- Deployment: none
+
 ## Agent roles
 
 No tool-specific roles are assigned. Setup can record multiple roles per tool here.

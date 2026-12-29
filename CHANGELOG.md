@@ -11,6 +11,13 @@ Created: 2026
 
 # Changelog
 
+## 29 December 2026: creative asset and strategy product choices
+
+- Added a Creative Assets product choice for briefs, prompts, Python and Shell tools, Homebrew tools, and reviewed media.
+- Added a Strategy and Research product choice for discussions, research, and analysis without source code.
+- Added target guides for both choices, with a Brewfile rule and the same record model as coding repositories.
+- Routed a strategy-only profile to the writing, record, and knowledge guides instead of the coding guides.
+
 ## 18 December 2026: touch and pointer gesture registry
 
 - Added a browser touch, mouse, trackpad, and pen gesture registry beside the keyboard registry.
