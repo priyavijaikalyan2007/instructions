@@ -11,6 +11,14 @@ Created: 2026
 
 # Changelog
 
+## 31 December 2026: document templates, phase 1
+
+- Added instructions/documents/DOCUMENTS.md: six document classes, length budgets, common parts, fill steps, and finishing checks.
+- Added one template for each class: messaging and positioning, PRD, bug report, KB article, incident update, and Show HN.
+- Made the Show HN template a brief for the maker, because Hacker News does not allow generated text in posts or comments.
+- Added a repository test for template headers, copy markers, preambles, placeholders, links, and the selection table.
+- Linked the templates from WORKFLOW.md, the instruction README, TESTING.md, and LITERATE_ERRORS.md.
+
 ## 29 December 2026: creative asset and strategy product choices
 
 - Added a Creative Assets product choice for briefs, prompts, Python and Shell tools, Homebrew tools, and reviewed media.

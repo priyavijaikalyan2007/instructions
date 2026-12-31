@@ -67,7 +67,8 @@ An agent never sets the status Approved. Only the owner does. A superseded docum
 
 Related links point to `PRODUCT.md`, `ARCHITECTURE.md`, `MESSAGING.md`, and other documents instead of repeating their content.
 
-A Summary states the problem, why it matters now, the proposal, the main risk, and who decides and by when.
+In a full document or a short record, the Summary states the problem, why it matters now, the proposal, the main risk, and who decides and by when.
+A setup template says what its own Summary contains.
 This follows the lead order in [LANGUAGE.md](../LANGUAGE.md#write-for-technical-leaders).
 
 ## Writing rules
@@ -124,6 +125,7 @@ For GTM material, also run this check before publication:
 grep -n '\[HYPOTHETICAL\]' <file>
 ```
 
+A match inside a code span that quotes a marker on purpose, such as a document about these templates, is not a failure.
 Then check the length with the command in [Classes](#classes) and open each relative link to confirm that it resolves.
 
 ## Records defined elsewhere

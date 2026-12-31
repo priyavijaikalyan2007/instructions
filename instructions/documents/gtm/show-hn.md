@@ -17,7 +17,7 @@ Created: 2026
 | Use when | People can try the product now, the maker built it personally, and the maker can answer questions on launch day |
 | Not for | Blog posts, sign-up or landing pages, newsletters, fundraising, or a minor feature release. Use a regular submission or another channel. |
 | Output | `marketing/<product>/show-hn.md` |
-| Budget | A brief of about 500 words. The maker writes the title and first comment. |
+| Budget | A brief of about 800 words, including the fixed tables and checklist. The maker writes the title and first comment. |
 
 Read [DOCUMENTS.md](../DOCUMENTS.md) before you fill this template.
 

@@ -233,9 +233,9 @@ Body: hidden metadata comment (Status Draft, Approved, or Published; Owner; Auth
 ### Task 9: Discovery links
 
 - `instructions/WORKFLOW.md`, Select shared concerns table: add the row from the design.
-- `instructions/README.md`: after the line that selects PERSISTENCE.md and UI_UX.md, add "Use [document templates](documents/DOCUMENTS.md) for designs, requirements, plans, reviews, test plans, user documents, customer messages, and launch material."
-- `instructions/TESTING.md`, after the playbooks and bugreports line: "Write bug reports from the [bug report template](documents/records/bug-report.md)."
-- `instructions/LITERATE_ERRORS.md`, section 5, after the JSON example: "Point `type` at a knowledge base article written from the [KB article template](documents/user/kb-article.md)."
+- `instructions/README.md`: after the line that selects PERSISTENCE.md and UI_UX.md, add `Use [document templates](documents/DOCUMENTS.md) for designs, requirements, plans, reviews, test plans, user documents, customer messages, and launch material.`
+- `instructions/TESTING.md`, after the playbooks and bugreports line: `Write bug reports from the [bug report template](documents/records/bug-report.md).`
+- `instructions/LITERATE_ERRORS.md`, section 5, after the JSON example: `Point type at a knowledge base article written from the [KB article template](documents/user/kb-article.md).`
 
 Run the test. Expect it to pass.
 

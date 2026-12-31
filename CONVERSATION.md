@@ -1016,3 +1016,7 @@ Response: Proposed artifact types. The owner separated setup templates from ongo
 User: Added user-facing structure (what this is for, how to use it, watch-outs, FAQ, details), GTM templates (press release, FAQ, marketing copy, blog post, Show HN, LinkedIn, Instagram and Meta, Product Hunt, Reddit, X, newsletters, YouTube), playbooks, postmortems, customer comms, outbound bug filings, and knowledge base articles. Pointed to the Monoleaf launch kit as an example.
 
 Response: Wrote instructions/maintenance/document-templates-design.md: 39 templates in six classes under instructions/documents/, one guide, copy markers, common parts, and length budgets. Choices made while writing are listed for owner confirmation.
+
+User: Approved the design choices and asked to run phase 1 in this session.
+
+Response: Added DOCUMENTS.md, six templates, a repository test, and guide links. A trial fill with Monoleaf, this library, and LITERATE_ERRORS.md examples led to four template fixes. The Hacker News guidelines forbid generated text, so the Show HN template is a brief and the maker writes the post.

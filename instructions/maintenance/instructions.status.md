@@ -158,3 +158,9 @@ Choices 9 Creative Assets and 10 Strategy and Research select new target guides.
 A strategy-only profile routes to record and writing guides. Combined profiles keep the coding guides.
 Creative asset setup adds build, test, clean, run, and package placeholders and a Brewfile checklist item.
 The assets repository keeps its existing profile. Its owner can reconfigure it with choice 9.
+
+## 31 December 2026: document templates, phase 1
+
+DOCUMENTS.md and one template for each class are in instructions/documents/. See document-templates-design.md and document-templates-plan.md.
+The Show HN template is a brief for the maker, because Hacker News does not allow generated text.
+Next: owner review of phase 1, then a phase 2 plan for the other 33 templates and the remaining guide links.

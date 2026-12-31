@@ -80,6 +80,8 @@ Read [DOCUMENTS.md](../DOCUMENTS.md) before you fill this template.
 
 ## Open questions
 
+<!-- guide: When there are no open questions, replace the table with "None, because" and the reason. -->
+
 | Question | Owner | Needed by |
 | --- | --- | --- |
 | <fill: question> | <fill: person> | <fill: YYYY-MM-DD> |

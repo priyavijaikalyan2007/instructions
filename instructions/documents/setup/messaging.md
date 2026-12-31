@@ -132,6 +132,8 @@ Unlike <fill: main alternative>, it <fill: main difference>.
 
 ## Open questions
 
+<!-- guide: When there are no open questions, replace the table with "None, because" and the reason. -->
+
 | Question | Owner |
 | --- | --- |
 | <fill: question> | <fill: person> |

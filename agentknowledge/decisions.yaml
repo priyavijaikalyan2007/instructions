@@ -232,3 +232,18 @@
     - scripts/profile_interview.py
     - scripts/profile_choices.py
     - scripts/project_scaffolding.py
+
+- id: ADR-014
+  title: Add a document template library with six classes and copy markers
+  date: 2026-12-31
+  status: Accepted
+  context: >-
+    Agents wrote a different shape of requirement, design, test plan, and user document in each session.
+    The owner chose one guide, instructions/documents/DOCUMENTS.md, and one file for each template, in six classes:
+    setup, full document, short record, user-facing, customer comms, and GTM. Full documents keep decisions in a main body
+    of about 3,500 words and put detail in appendices. Agents copy text between template markers, fill <fill: ...> values,
+    and never set Approved. Records that WORKFLOW.md defines stay out of the library. Phase 1 adds one template for each class.
+  files:
+    - instructions/documents/DOCUMENTS.md
+    - instructions/maintenance/document-templates-design.md
+    - scripts/tests/test_document_templates.py

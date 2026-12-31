@@ -75,7 +75,7 @@ The library has 39 templates in six classes.
 ## Discovery and links
 
 Add this row to the WORKFLOW.md "Select shared concerns" table:
-"Writing a requirement, design, plan, review, test plan, user document, customer message, or launch material: [DOCUMENTS.md](documents/DOCUMENTS.md)".
+`Writing a requirement, design, plan, review, test plan, user document, customer message, or launch material: [DOCUMENTS.md](documents/DOCUMENTS.md)`.
 
 These guides name a document location without a format. Each one links to the matching template and does not restate it:
 
