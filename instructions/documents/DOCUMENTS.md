@@ -43,7 +43,7 @@ Stop writing when the reader has what they need to decide. Do not add text to re
 Measure a main body approximately. Count the words from the title to the first `## Appendix` heading, without guide comments:
 
 ```sh
-sed '/^## Appendix/,$d' <file> | sed '/<!--/,/-->/d' | wc -w
+sed '/^## Appendix/,$d' <file> | perl -0pe 's/<!--.*?-->//gs' | wc -w
 ```
 
 The count includes the metadata table. Treat each budget as approximate.

@@ -1019,4 +1019,4 @@ Response: Wrote instructions/maintenance/document-templates-design.md: 39 templa
 
 User: Approved the design choices and asked to run phase 1 in this session.
 
-Response: Added DOCUMENTS.md, six templates, a repository test, and guide links. A trial fill with Monoleaf, this library, and LITERATE_ERRORS.md examples led to four template fixes. The Hacker News guidelines forbid generated text, so the Show HN template is a brief and the maker writes the post.
+Response: Added DOCUMENTS.md, six templates, a repository test, and guide links. A trial fill with Monoleaf, this library, and LITERATE_ERRORS.md examples led to four template fixes. The Hacker News guidelines forbid generated text, so the Show HN template is written as a brief and the maker writes the post. The owner has not yet chosen between a brief only and a brief with a labeled draft.

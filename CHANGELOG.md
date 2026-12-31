@@ -15,7 +15,7 @@ Created: 2026
 
 - Added instructions/documents/DOCUMENTS.md: six document classes, length budgets, common parts, fill steps, and finishing checks.
 - Added one template for each class: messaging and positioning, PRD, bug report, KB article, incident update, and Show HN.
-- Made the Show HN template a brief for the maker, because Hacker News does not allow generated text in posts or comments.
+- Wrote the Show HN template as a brief for the maker, because Hacker News does not allow generated text in posts or comments. The owner has not yet chosen this approach.
 - Added a repository test for template headers, copy markers, preambles, placeholders, links, and the selection table.
 - Linked the templates from WORKFLOW.md, the instruction README, TESTING.md, and LITERATE_ERRORS.md.
 

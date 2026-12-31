@@ -138,7 +138,7 @@ Writing rules that apply to every class:
 | GTM | Core message | Disclosures | Set by the channel | Draft, Approved, Published |
 
 Measure a main body approximately: count the words from the title to the first `## Appendix` heading, without guide comments.
-`sed '/^## Appendix/,$d' <file> | sed '/<!--/,/-->/d' | wc -w` gives the count. It includes the metadata table, so treat the budget as approximate.
+`sed '/^## Appendix/,$d' <file> | perl -0pe 's/<!--.*?-->//gs' | wc -w` gives the count. It includes the metadata table, so treat the budget as approximate.
 Output paths in this design are defaults. A path in project facts or a target guide takes priority.
 A superseded document links to its replacement.
 
