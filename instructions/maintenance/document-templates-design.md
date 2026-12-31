@@ -36,7 +36,22 @@ This design adds one template for each kind of document that a project initializ
 | Channel templates | One template for each channel, because channel norms conflict. |
 | Quotes and testimonials | Real, attributed, and approved by the person quoted. A working-backwards draft may hold a quote labeled `[HYPOTHETICAL]`. It must be removed before publication. |
 | Bug filing | Outbound only: a template for filing a bug against an upstream project or vendor. |
-| Specification location | This repository keeps plans and designs in `instructions/maintenance/`. |
+
+## Added while writing
+
+These choices were made while writing this specification. The owner has not yet confirmed them.
+
+| Choice | Proposal |
+| --- | --- |
+| Specification location | `instructions/maintenance/`, beside the other plans and reviews in this repository. |
+| Placeholder grammar | `<fill: description>`, so that a check finds unfilled values without matching HTML or path notation. |
+| Status values | User-facing: Draft, Published. Customer comms: Draft, Approved, Sent. GTM: Draft, Approved, Published. |
+| Hypothesis label | Added to the inline labels for unconfirmed causes in bug reports and analyses. |
+| Output paths | Defaults. A path recorded in project facts or a target guide takes priority, such as `playbooks/<app-name>/` in APPS.md. |
+| Finishing checks | The grep and link checks in the Finishing checks section. |
+| Repository test | The unit test in the Repository checks section. |
+| Creative assets link | CREATIVE_ASSETS.md links to the launch kit and video script templates. |
+| Delivery | Two phases. Phase 1 writes DOCUMENTS.md, the repository test, and one template for each class for owner review. Phase 2 writes the other 33 templates. |
 
 ## Layout
 
@@ -83,7 +98,7 @@ The markers follow the existing `instructions:managed:start` pattern and work ar
 
 Inside the copied text:
 
-- Values to fill use `<angle brackets>`.
+- Values to fill use `<fill: description>`, for example `<fill: feature name>`. No other notation marks a placeholder.
 - Guidance uses `<!-- guide: ... -->` comments. The agent deletes each one after it fills the section.
 - An optional section has a guide comment that says when to delete it.
 - The new document receives its own header under COPYRIGHT_HEADER.md.
@@ -122,7 +137,9 @@ Writing rules that apply to every class:
 | Customer comms | What is happening | What happens next | Per template, 150 to 300 words | Draft, Approved, Sent |
 | GTM | Core message | Disclosures | Set by the channel | Draft, Approved, Published |
 
-Measure a main body with `wc -w` on the text from the title to the first `## Appendix` heading, without guide comments.
+Measure a main body approximately: count the words from the title to the first `## Appendix` heading, without guide comments.
+`sed '/^## Appendix/,$d' <file> | sed '/<!--/,/-->/d' | wc -w` gives the count. It includes the metadata table, so treat the budget as approximate.
+Output paths in this design are defaults. A path in project facts or a target guide takes priority.
 A superseded document links to its replacement.
 
 ## Setup class
@@ -245,9 +262,9 @@ Platform limits are researched when each template is written and recorded with s
 DOCUMENTS.md ends with checks that an agent runs before it reports a document as finished:
 
 - `grep -n '<!-- guide:' <file>` returns nothing.
-- `grep -nE '<[a-z][a-z -]*>' <file>` shows no unfilled placeholder.
+- `grep -n '<fill:' <file>` returns nothing.
 - For GTM files, `grep -n '\[HYPOTHETICAL\]' <file>` returns nothing before publication.
-- For full documents, the main-body word count is within budget.
+- For full documents and short records, the approximate word count is within budget.
 - Every relative link resolves.
 
 ## Repository checks

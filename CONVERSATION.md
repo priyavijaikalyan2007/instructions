@@ -1006,3 +1006,13 @@ Response: Asked four design questions. The owner chose a dedicated creative asse
 User: lgtm.
 
 Response: Added choices 9 Creative Assets and 10 Strategy and Research, with instructions/creative-assets/CREATIVE_ASSETS.md and instructions/strategy/STRATEGY.md. A strategy-only profile routes to WORKFLOW.md, LANGUAGE.md, COPYRIGHT_HEADER.md, KNOWLEDGE_ARCHITECTURE.md, and STRATEGY.md. Combined profiles keep the coding guides. Creative asset setup adds tool placeholders and a Brewfile checklist item. Strategy setup adds no operation scripts. The assets repository was not changed.
+
+## 31 December 2026: document templates design
+
+User: Every design, strategy, user journey, manual test plan, requirements, and user-facing document is different each time. Let's add a document template instruction with generic templates for each type of artifact. First walk through the types, then each format.
+
+Response: Proposed artifact types. The owner separated setup templates from ongoing work templates, set a main body of three to six pages with details in appendices, and excluded records that WORKFLOW.md already defines.
+
+User: Added user-facing structure (what this is for, how to use it, watch-outs, FAQ, details), GTM templates (press release, FAQ, marketing copy, blog post, Show HN, LinkedIn, Instagram and Meta, Product Hunt, Reddit, X, newsletters, YouTube), playbooks, postmortems, customer comms, outbound bug filings, and knowledge base articles. Pointed to the Monoleaf launch kit as an example.
+
+Response: Wrote instructions/maintenance/document-templates-design.md: 39 templates in six classes under instructions/documents/, one guide, copy markers, common parts, and length budgets. Choices made while writing are listed for owner confirmation.
