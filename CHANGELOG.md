@@ -15,7 +15,7 @@ Created: 2026
 
 - Added instructions/documents/DOCUMENTS.md: six document classes, length budgets, common parts, fill steps, and finishing checks.
 - Added one template for each class: messaging and positioning, PRD, bug report, KB article, incident update, and Show HN.
-- Each GTM template records whether its platform allows generated text. Where it does not, the agent writes the full draft with a `[REWRITE BY HAND]` warning, and the owner decides what to post.
+- Each GTM template records whether its platform allows generated text. Where the platform forbids or restricts it, the agent writes the full draft with a `[REWRITE BY HAND]` warning, and the owner decides what to post.
 - The Show HN template drafts the title and first comment with that warning, because Hacker News does not allow generated or AI-edited text.
 - Added a repository test for template headers, copy markers, preambles, placeholders, links, and the selection table.
 - Linked the templates from WORKFLOW.md, the instruction README, TESTING.md, and LITERATE_ERRORS.md.

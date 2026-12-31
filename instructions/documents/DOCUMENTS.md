@@ -87,13 +87,15 @@ Follow [LANGUAGE.md](../LANGUAGE.md). The templates do not repeat its rules.
 
 Some platforms do not allow generated or AI-edited text. Each GTM template records the platform rule in a Generated text row of its Platform limits table, with the source and the date checked.
 
-- When the platform allows generated text, write text that is ready to post.
-- When the platform does not allow generated text, or states no rule, still write the full text.
+- When the platform forbids or restricts generated text, still write the full text.
   Put a warning directly above each draft, outside the text to paste:
 
   ```markdown
-  > **[REWRITE BY HAND]** <the platform rule>. Rewrite this draft in your own words before you post it.
+  > **[REWRITE BY HAND]** <fill: the platform rule, in one sentence>. Rewrite this draft in your own words before you post it.
   ```
+
+- In all other cases, write text that is ready to post. The row says "Allowed" or "No rule stated" with the source and date checked.
+  For the project's own channels, such as a blog, newsletter, or press release, the row says "Own channel".
 
 The owner decides what to post. Only the owner removes a warning.
 

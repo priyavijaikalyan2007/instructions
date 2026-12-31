@@ -1025,5 +1025,5 @@ Response: Added DOCUMENTS.md, six templates, a repository test, and guide links.
 
 User: Agreed on the Hacker News call. Depending on the target site, either generate the material directly or generate it with warnings to rewrite by hand. Then the user decides what to do.
 
-Response: DOCUMENTS.md now sets the rule for each GTM template from a Generated text row in its platform limits. Where a platform does not allow generated text, or states no rule, each draft carries a `[REWRITE BY HAND]` warning.
+Response: DOCUMENTS.md now sets the rule for each GTM template from a Generated text row in its platform limits. Where a platform forbids or restricts generated text, each draft carries a `[REWRITE BY HAND]` warning. Other drafts are ready to post.
 The Show HN template now drafts the title and first comment with that warning. A test requires the row in every GTM template.

@@ -52,7 +52,7 @@ These choices were made while writing this specification. The owner has not yet 
 | Finishing checks | The grep and link checks in the Finishing checks section. |
 | Repository test | The unit test in the Repository checks section. |
 | Creative assets link | CREATIVE_ASSETS.md links to the launch kit and video script templates. |
-| Rewrite warning | The marker `[REWRITE BY HAND]` in a blockquote above each draft. A platform that states no rule gets the warning too. |
+| Rewrite warning | The marker `[REWRITE BY HAND]` in a blockquote above each draft, only where the cited rule forbids or restricts generated text. "No rule stated" and "Own channel" drafts are ready to post. |
 | Delivery | Two phases. Phase 1 writes DOCUMENTS.md, the repository test, and one template for each class for owner review. Phase 2 writes the other 33 templates. |
 
 ## Layout
@@ -238,7 +238,7 @@ Every GTM template has these parts:
 - Assets: file, size, alt text, and display order.
 - Platform limits: value, source URL, and date checked. Agents check a limit again when its date is more than about 90 days old.
   A Generated text row records whether the platform allows generated or AI-edited text.
-  When it does not, or states no rule, each draft carries a `[REWRITE BY HAND]` warning.
+  When the rule forbids or restricts it, each draft carries a `[REWRITE BY HAND]` warning. Own channels say "Own channel".
 - Disclosures: synthetic voice or media, sample data, and affiliation.
 
 The owner approves each item before it is posted.

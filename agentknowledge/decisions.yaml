@@ -243,9 +243,20 @@
     setup, full document, short record, user-facing, customer comms, and GTM. Full documents keep decisions in a main body
     of about 3,500 words and put detail in appendices. Agents copy text between template markers, fill <fill: ...> values,
     and never set Approved. Records that WORKFLOW.md defines stay out of the library. Phase 1 adds one template for each class.
-    Each GTM template follows its platform rule on generated text: ready-to-post text where allowed, otherwise full drafts
-    marked [REWRITE BY HAND]. The owner decides what to post.
   files:
     - instructions/documents/DOCUMENTS.md
     - instructions/maintenance/document-templates-design.md
+    - scripts/tests/test_document_templates.py
+- id: ADR-015
+  title: Follow each platform's generated-text rule in GTM templates
+  date: 2027-01-01
+  status: Accepted
+  context: >-
+    Hacker News does not allow generated or AI-edited text, and other platforms may set their own rules.
+    The owner chose to set the behavior per channel. Each GTM template records the rule in a Generated text row.
+    Where the cited rule forbids or restricts generated text, the agent writes the full draft with a [REWRITE BY HAND]
+    warning. Otherwise the text is ready to post. The owner decides what to post.
+  files:
+    - instructions/documents/DOCUMENTS.md
+    - instructions/documents/gtm/show-hn.md
     - scripts/tests/test_document_templates.py
