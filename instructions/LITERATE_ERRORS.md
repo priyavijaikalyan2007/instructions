@@ -169,6 +169,7 @@ this structure (extending RFC 7807 Problem Details):
 ```
 
 Components should map this structure to the `LiterateError` interface for rendering.
+Point `type` at a knowledge base article written from the [KB article template](documents/user/kb-article.md).
 
 ---
 

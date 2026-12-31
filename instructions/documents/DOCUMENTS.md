@@ -1,0 +1,133 @@
+<!--
+SPDX-FileCopyrightText: 2026 Priya Vijai Kalyan <priyavijai.kalyan2007@proton.me>
+SPDX-FileCopyrightText: 2026 Outcrop Inc
+SPDX-License-Identifier: MIT
+Repository: instructions
+File GUID: 510c6c60-1c6e-49cc-9b26-2c23fe90b21c
+Created: 2026
+-->
+
+<!-- AGENT: Guide to the document template library: classes, budgets, common parts, filling, selection, and finishing checks. -->
+
+# Document templates
+
+This library gives each kind of document that a project writes one fixed shape.
+Requirements, designs, reviews, test plans, user documents, customer messages, and launch material use these templates.
+When two documents of the same kind have the same sections, a reader can compare them and find each part quickly.
+
+Read this guide, then read only the template that the task needs. Do not load the whole library.
+
+## Classes
+
+Each template belongs to one class. The class sets the opening section, the closing sections, the length, and the status values.
+
+| Class | Opening | Ends with | Length rule | Status values |
+| --- | --- | --- | --- | --- |
+| Setup | Summary | Open questions | 1,500 to 2,500 words, set by each template | Draft, Current, plus a Last reviewed date |
+| Full document | Summary | Risks and tradeoffs, Open questions, Appendices | Main body at most about 3,500 words | Draft, In review, Approved, Superseded |
+| Short record | Summary | Open questions | At most about 800 words, no appendices | Set by each template |
+| User-facing | What this is for | Details | No limit | Draft, Published |
+| Customer comms | What is happening | What happens next | 150 to 300 words, set by each template | Draft, Approved, Sent |
+| GTM | Core message | Disclosures | Set by the channel | Draft, Approved, Published |
+
+Setup documents are written once, when a project starts, and reviewed when the product changes.
+The other classes are written again and again during ongoing work.
+
+A full document has a main body and appendices. The main body holds what a reader needs to decide: goals, options, the recommendation, tradeoffs, risks, and open questions.
+The appendices hold the evidence and detail. The main body must stand alone and must link to each appendix.
+An appendix never adds a requirement or a decision that the main body does not state.
+
+The main body of a full document is about six pages of letter or A4 paper at most. The budget is a ceiling, not a target.
+Stop writing when the reader has what they need to decide. Do not add text to reach a length.
+
+Measure a main body approximately. Count the words from the title to the first `## Appendix` heading, without guide comments:
+
+```sh
+sed '/^## Appendix/,$d' <file> | sed '/<!--/,/-->/d' | wc -w
+```
+
+The count includes the metadata table. Treat each budget as approximate.
+
+## Common parts
+
+Every document has these parts, in this order:
+
+1. The file header from [COPYRIGHT_HEADER.md](../COPYRIGHT_HEADER.md).
+2. Metadata: status, owner, authors, updated, and related links.
+3. The opening section of its class: Summary, What this is for, What is happening, or Core message.
+4. The body of its template.
+5. Open questions, each with an owner, in full documents and short records.
+6. Appendices, titled `## Appendix A: <title>`, in full documents only.
+
+Internal documents show the metadata as a table. User-facing documents, customer comms, and GTM material are published or sent.
+They keep the same fields in an HTML comment under the header, so that the fields do not appear to readers.
+
+The owner is always the person who decides. An agent can be an author but never the owner.
+An agent never sets the status Approved. Only the owner does. A superseded document links to its replacement.
+
+Related links point to `PRODUCT.md`, `ARCHITECTURE.md`, `MESSAGING.md`, and other documents instead of repeating their content.
+
+A Summary states the problem, why it matters now, the proposal, the main risk, and who decides and by when.
+This follows the lead order in [LANGUAGE.md](../LANGUAGE.md#write-for-technical-leaders).
+
+## Writing rules
+
+Follow [LANGUAGE.md](../LANGUAGE.md). The templates do not repeat its rules.
+
+- Label each statement that is not an established fact where it appears: Assumption, Estimate, Hypothesis, or Recommendation.
+- Give the inputs and the method for each Estimate. Never present an estimate as a measurement.
+- Cite each external fact with a link or a document path and the date you accessed it.
+- State your confidence and the reason for it when evidence is incomplete or disputed.
+- A recommendation is not a decision. Record only the decisions that the owner made.
+- Quotes and testimonials must be real, attributed, and approved by the person quoted.
+  An internal working-backwards draft may hold a quote labeled `[HYPOTHETICAL]`. Remove it before anything is published.
+
+## Fill a template
+
+1. Select a template from the table below. Read its preamble: use it only for the stated purpose.
+2. Copy the text between `<!-- template:start -->` and `<!-- template:end -->` to the output path. Do not copy the markers.
+3. Add the file header from COPYRIGHT_HEADER.md at the top of the new file, with a new file GUID.
+4. Replace each `<fill: ...>` value. The description inside the marker says what the value is.
+5. Write each section. Delete each `<!-- guide: ... -->` comment when its section is complete.
+6. Keep every required section. When a required section does not apply, write "None, because" and the reason.
+7. Delete an optional section when its guide comment says it does not apply.
+8. Write each relative link from the location of the new file.
+9. Set the status. Use Draft or In review until the owner approves.
+10. Run the finishing checks.
+
+Output paths in the table are defaults. A path in the project facts or in a target guide takes priority.
+For example, a native app can keep its playbooks under `playbooks/<app-name>/`.
+
+## Select a template
+
+| Template | Class | Use when | Output |
+| --- | --- | --- | --- |
+| [Messaging and positioning](setup/messaging.md) | Setup | The product needs one source of audience, promise, proof, and story for all launch material | `MESSAGING.md` |
+| [PRD](full/prd.md) | Full document | A feature needs agreed requirements before design starts | `specs/<topic>.prd.md` |
+| [Bug report](records/bug-report.md) | Short record | Someone finds or reports a defect in this project | `bugreports/<id>-<slug>.md` |
+| [KB article](user/kb-article.md) | User-facing | Users search for an error code or a known symptom | `docs/kb/<ERROR_CODE>.md` |
+| [Incident update](comms/incident-update.md) | Customer comms | An incident affects customers now | `comms/<date>-<slug>.md` |
+| [Show HN](gtm/show-hn.md) | GTM | People can try the product now and the maker will answer questions | `marketing/<product>/show-hn.md` |
+
+## Finishing checks
+
+Run these checks before you report a document as finished. Each command must print nothing.
+
+```sh
+grep -n '<!-- guide:' <file>
+grep -n '<fill:' <file>
+```
+
+For GTM material, also run this check before publication:
+
+```sh
+grep -n '\[HYPOTHETICAL\]' <file>
+```
+
+Then check the length with the command in [Classes](#classes) and open each relative link to confirm that it resolves.
+
+## Records defined elsewhere
+
+This library does not cover the records that [WORKFLOW.md](../WORKFLOW.md) defines.
+Architectural decisions go in `agentknowledge/decisions.yaml`. Session history goes in `agentknowledge/history.jsonl`.
+Requests and responses go in `CONVERSATION.md`. Workstream progress goes in `specs/<workstream>.status.md`.

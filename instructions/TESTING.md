@@ -47,6 +47,7 @@ A tool-required tests/ inside a component does not change the root test/ convent
 Generic test paths in language examples are relative to their owning component unless explicitly identified as repository-root paths.
 Preserve existing root tests/ until an approved migration updates all commands and references.
 Store manual test procedures in playbooks/ and bug reproduction evidence in bugreports/.
+Write bug reports from the [bug report template](documents/records/bug-report.md).
 Keep product acceptance requirements in specs/ and user-facing instructions in docs/.
 
 ## Test Categories
