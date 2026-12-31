@@ -266,3 +266,4 @@ Fix each template problem that the fill shows. Give the owner the sample paths f
 ## Phase 2
 
 After owner review of phase 1, write a phase 2 plan for the other 33 templates, their selection table rows, and the remaining guide links from the design.
+For each GTM template, read the platform's own rule on generated text and record it in the Generated text row.

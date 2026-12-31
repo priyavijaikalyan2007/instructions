@@ -1020,3 +1020,10 @@ Response: Wrote instructions/maintenance/document-templates-design.md: 39 templa
 User: Approved the design choices and asked to run phase 1 in this session.
 
 Response: Added DOCUMENTS.md, six templates, a repository test, and guide links. A trial fill with Monoleaf, this library, and LITERATE_ERRORS.md examples led to four template fixes. The Hacker News guidelines forbid generated text, so the Show HN template is written as a brief and the maker writes the post. The owner has not yet chosen between a brief only and a brief with a labeled draft.
+
+## 1 January 2027: generated text in launch material
+
+User: Agreed on the Hacker News call. Depending on the target site, either generate the material directly or generate it with warnings to rewrite by hand. Then the user decides what to do.
+
+Response: DOCUMENTS.md now sets the rule for each GTM template from a Generated text row in its platform limits. Where a platform does not allow generated text, or states no rule, each draft carries a `[REWRITE BY HAND]` warning.
+The Show HN template now drafts the title and first comment with that warning. A test requires the row in every GTM template.

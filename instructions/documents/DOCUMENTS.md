@@ -83,6 +83,20 @@ Follow [LANGUAGE.md](../LANGUAGE.md). The templates do not repeat its rules.
 - Quotes and testimonials must be real, attributed, and approved by the person quoted.
   An internal working-backwards draft may hold a quote labeled `[HYPOTHETICAL]`. Remove it before anything is published.
 
+## Generated text in launch material
+
+Some platforms do not allow generated or AI-edited text. Each GTM template records the platform rule in a Generated text row of its Platform limits table, with the source and the date checked.
+
+- When the platform allows generated text, write text that is ready to post.
+- When the platform does not allow generated text, or states no rule, still write the full text.
+  Put a warning directly above each draft, outside the text to paste:
+
+  ```markdown
+  > **[REWRITE BY HAND]** <the platform rule>. Rewrite this draft in your own words before you post it.
+  ```
+
+The owner decides what to post. Only the owner removes a warning.
+
 ## Fill a template
 
 1. Select a template from the table below. Read its preamble: use it only for the stated purpose.
@@ -126,6 +140,7 @@ grep -n '\[HYPOTHETICAL\]' <file>
 ```
 
 A match inside a code span that quotes a marker on purpose, such as a document about these templates, is not a failure.
+A `[REWRITE BY HAND]` warning is not a failure. It stays until the owner rewrites the draft.
 Then check the length with the command in [Classes](#classes) and open each relative link to confirm that it resolves.
 
 ## Records defined elsewhere

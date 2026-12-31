@@ -7,7 +7,7 @@ File GUID: bbcf0709-367a-4e24-b1df-b451e4c9b2ea
 Created: 2026
 -->
 
-<!-- AGENT: GTM template for a Show HN brief: eligibility, facts, talking points, and rules; the maker writes the post. -->
+<!-- AGENT: GTM template for Show HN: eligibility, a draft title and first comment marked for the maker to rewrite, and rules. -->
 
 # Show HN template
 
@@ -17,13 +17,13 @@ Created: 2026
 | Use when | People can try the product now, the maker built it personally, and the maker can answer questions on launch day |
 | Not for | Blog posts, sign-up or landing pages, newsletters, fundraising, or a minor feature release. Use a regular submission or another channel. |
 | Output | `marketing/<product>/show-hn.md` |
-| Budget | A brief of about 800 words, including the fixed tables and checklist. The maker writes the title and first comment. |
+| Budget | About 1,100 words, including the fixed tables and checklist. The first comment is about 250 words. |
 
 Read [DOCUMENTS.md](../DOCUMENTS.md) before you fill this template.
 
 Hacker News does not allow generated or AI-edited text in posts or comments.
-So this template produces a brief for the maker, not text to paste. The agent gathers facts, checks eligibility, and lists talking points.
-The maker writes the title and the first comment in their own words. Sources, checked 2026-12-31:
+So the agent writes a draft title and first comment, and marks each one with a warning to rewrite it by hand.
+The maker decides what to post. Sources, checked 2026-12-31:
 [Show HN rules](https://news.ycombinator.com/showhn.html) and [Hacker News guidelines](https://news.ycombinator.com/newsguidelines.html).
 
 <!-- template:start -->
@@ -35,9 +35,7 @@ Updated: <fill: YYYY-MM-DD>
 Related: <fill: MESSAGING.md and the launch kit index>
 -->
 
-# Show HN brief: <fill: product name>
-
-<!-- guide: This is a brief for the maker. Do not write the title or the first comment as finished prose. Hacker News does not allow generated or AI-edited text. Give the maker facts and points, and let the maker write. -->
+# Show HN: <fill: product name>
 
 ## Core message
 
@@ -64,20 +62,24 @@ Related: <fill: MESSAGING.md and the launch kit index>
 
 ## Submission
 
-| Field | Notes for the maker |
+> **[REWRITE BY HAND]** Hacker News does not allow generated or AI-edited text. Rewrite this draft in your own words before you post it.
+
+| Field | Value |
 | --- | --- |
-| Title | <fill: points for the title. It must start with "Show HN:". No uppercase for emphasis, no exclamation points, and no site name.> |
+| Title | <fill: draft title. Start with "Show HN:", then the name and what it does. No uppercase for emphasis, no exclamation points, and no site name.> |
 | URL | <fill: the product or repository that people can try, not a sign-up page> |
 
-## Talking points for the first comment
+## First comment
 
-<!-- guide: Points, not sentences to paste. Cover why the maker built it, how it works technically, what was hard, how to try it, the license and price, and one open question that invites discussion. Keep each point to a fact or an idea that the maker can say in their own words. -->
+> **[REWRITE BY HAND]** Hacker News does not allow generated or AI-edited text. Rewrite this draft in your own words before you post it.
 
-- <fill: point>
+<!-- guide: About 250 words in the first person, plain and specific. Cover why the maker built it, how it works technically, what was hard, how to try it, the license and price, and one open question that invites discussion. No marketing language. -->
+
+<fill: draft first comment>
 
 ## Claims check
 
-<!-- guide: Each fact in the talking points, with its proof ID from MESSAGING.md or a verified fact with a source. Remove a point that has no source. -->
+<!-- guide: Each fact in the title and first comment, with its proof ID from MESSAGING.md or a verified fact with a source. Remove a claim that has no source. -->
 
 | Claim | Source |
 | --- | --- |
@@ -106,7 +108,7 @@ Related: <fill: MESSAGING.md and the launch kit index>
 
 <!-- guide: Complete before and on the day of posting. -->
 
-- [ ] The maker wrote the title and the first comment.
+- [ ] The maker read each draft marked "[REWRITE BY HAND]" and decided what to post.
 - [ ] The URL works in a signed-out browser, on a phone and a computer.
 - [ ] The maker is free to answer questions for several hours after posting.
 - [ ] Nobody has been asked to vote or comment.

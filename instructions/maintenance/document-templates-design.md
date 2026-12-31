@@ -36,6 +36,7 @@ This design adds one template for each kind of document that a project initializ
 | Channel templates | One template for each channel, because channel norms conflict. |
 | Quotes and testimonials | Real, attributed, and approved by the person quoted. A working-backwards draft may hold a quote labeled `[HYPOTHETICAL]`. It must be removed before publication. |
 | Bug filing | Outbound only: a template for filing a bug against an upstream project or vendor. |
+| Generated text in GTM | Set for each channel by the platform rule. Where generated text is allowed, the agent writes text ready to post. Where it is not, the agent writes the full text with a warning to rewrite it by hand. The owner decides what to post. |
 
 ## Added while writing
 
@@ -51,6 +52,7 @@ These choices were made while writing this specification. The owner has not yet 
 | Finishing checks | The grep and link checks in the Finishing checks section. |
 | Repository test | The unit test in the Repository checks section. |
 | Creative assets link | CREATIVE_ASSETS.md links to the launch kit and video script templates. |
+| Rewrite warning | The marker `[REWRITE BY HAND]` in a blockquote above each draft. A platform that states no rule gets the warning too. |
 | Delivery | Two phases. Phase 1 writes DOCUMENTS.md, the repository test, and one template for each class for owner review. Phase 2 writes the other 33 templates. |
 
 ## Layout
@@ -235,6 +237,8 @@ Every GTM template has these parts:
 - One call to action.
 - Assets: file, size, alt text, and display order.
 - Platform limits: value, source URL, and date checked. Agents check a limit again when its date is more than about 90 days old.
+  A Generated text row records whether the platform allows generated or AI-edited text.
+  When it does not, or states no rule, each draft carries a `[REWRITE BY HAND]` warning.
 - Disclosures: synthetic voice or media, sample data, and affiliation.
 
 The owner approves each item before it is posted.
@@ -247,7 +251,7 @@ The owner approves each item before it is posted.
 | Web and email copy | Landing page (hero, subhead, call to action, three benefits with proof, FAQ, closing call to action); App store listing (name, subtitle, description, keywords, screenshot captions); Launch email (subject, preheader, body, call to action, plain-text version, legal footer from project facts) |
 | Newsletter | Subject; Preheader; Opening line; Lead story; Two to four short items (headline, two sentences, link); What is next; Plain-text version; Legal footer |
 | Video script | Lengths, aspect ratios, and edits; Scene table (timecode, duration, visual, narration, on-screen text, audio); Scenes in the short edit; Caption files; Disclosures |
-| Show HN | Title `Show HN: <Name> – <what it does>`; URL to the product or repository without a sign-up wall; Maker's first comment (why, how it works, what is hard, an open question, how to try it, license and price); No marketing language; No request for votes; Be present to answer |
+| Show HN | Eligibility against the Show HN rules; Title `Show HN: <Name> – <what it does>`; URL to the product or repository without a sign-up wall; Maker's first comment (why, how it works, what is hard, an open question, how to try it, license and price). Hacker News does not allow generated text, so the title and comment are drafts with a rewrite warning. No marketing language; No request for votes; Be present to answer |
 | Reddit | Table for each subreddit (rules and date checked, self-promotion policy, flair, title variant); Body that gives value first and discloses the maker; First comment |
 | X | Single post; Optional thread of numbered posts that each stand alone; Media and alt text; Link placement; Tag accounts only with permission |
 | LinkedIn | Hook in the first two lines before "see more"; Story; Call to action and link; Media; At most three hashtags |

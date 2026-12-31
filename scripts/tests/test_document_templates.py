@@ -105,6 +105,11 @@ class DocumentTemplateTests(unittest.TestCase):
                 with self.subTest(path=path.relative_to(LIBRARY).as_posix(), line=line):
                     self.assertIsNone(STRAY_ANGLE.search(line))
 
+    def test_gtm_templates_state_the_generated_text_rule(self):
+        for path in sorted((LIBRARY / "gtm").glob("*.md")):
+            with self.subTest(path=path.relative_to(LIBRARY).as_posix()):
+                self.assertRegex(body(path.read_text()), r"(?m)^\| Generated text \|")
+
 
 if __name__ == "__main__":
     unittest.main()
