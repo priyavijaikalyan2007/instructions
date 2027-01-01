@@ -148,6 +148,9 @@ For example, a native app can keep its playbooks under `playbooks/<app-name>/`.
 | [Launch kit](gtm/launch-kit.md) | GTM | A launch uses more than one channel | `marketing/<product>/README.md` |
 | [Press release](gtm/press-release.md) | GTM | Announcing a launch to the press, or drafting working backwards with the FAQ | `marketing/<product>/press-release.md` |
 | [Blog post](gtm/blog-post.md) | GTM | Publishing an article on the project's own blog | `marketing/<product>/blog-<slug>.md` |
+| [Web and email copy](gtm/web-email-copy.md) | GTM | A launch needs landing page, app store listing, or launch email copy | `marketing/<product>/web-email-copy.md` |
+| [Newsletter](gtm/newsletter.md) | GTM | Sending a periodic update to subscribers | `marketing/<product>/newsletter-<date>.md` |
+| [Video script](gtm/video-script.md) | GTM | A launch needs a video | `marketing/<product>/video-script.md` |
 | [Show HN](gtm/show-hn.md) | GTM | People can try the product now and the maker will answer questions | `marketing/<product>/show-hn.md` |
 
 ## Finishing checks
