@@ -1035,3 +1035,16 @@ User: Approved phase 1 and the phase 2 plan, and asked to run it in this session
 Response: Added the other 33 templates, four structure tests, and five guide links. Platform limits and generated-text rules come from each platform's own pages.
 Product Hunt and Reddit drafts carry the rewrite warning. X limits are left to fill because its help pages refused automated access.
 A trial fill of 13 samples led to one template fix: user-facing documents say when their steps were not run against a build.
+
+## 2 January 2027: Reddit disclosure and release notes class
+
+User: Reddit: both. Release Notes: user facing.
+
+Response: Reddit drafts keep the rewrite warning and end the post with a disclosure line. DOCUMENTS.md states when a draft needs that line.
+The release notes template moved to the user-facing class and follows its order: new and improved features under How to use it,
+breaking changes, deprecations, and known issues under Watch out for, and fixes under Details. ADR-016.
+The owner decided the two answers. The agent proposed the general disclosure rule, when the line may be dropped, and the section mapping.
+
+User: decisions lok good.
+
+Response: Recorded the three proposals as confirmed in ADR-016 and the status file.

@@ -17,6 +17,7 @@ Created: 2027
 
 **Design:** [document-templates-design.md](document-templates-design.md). It is the authority for sections, budgets, and rules.
 **Phase 1:** [document-templates-plan.md](document-templates-plan.md). Its six templates are the models: copy their form, not their content.
+**Note, 2 January 2027:** Release notes later moved to `user/release-notes.md`, in the user-facing class. See ADR-016.
 
 **Architecture:** No script changes. Each template is one Markdown file in its class folder under `instructions/documents/`.
 `scripts/tests/test_document_templates.py` checks structure. DOCUMENTS.md lists every template in its selection table.
