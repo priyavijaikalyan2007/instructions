@@ -129,6 +129,8 @@ For example, a native app can keep its playbooks under `playbooks/<app-name>/`.
 | [Manual test plan](full/manual-test-plan.md) | Full document | A release or feature needs planned manual testing | `playbooks/<topic>.test-plan.md` |
 | [Postmortem](full/postmortem.md) | Full document | An incident affected users or data, or the owner reviews a near miss | `postmortems/<date>-<slug>.md` |
 | [FAQ](full/faq.md) | Full document | A proposal is argued working backwards with a press release draft | `specs/<topic>.faq.md` |
+| [Implementation plan](records/implementation-plan.md) | Short record | Approved requirements or a design need ordered tasks before code | `specs/<topic>.plan.md` |
+| [Review](records/review.md) | Short record | Code, a document, or a system needs a recorded review or audit | `reviews/<date>-<topic>.md` |
 | [Bug report](records/bug-report.md) | Short record | Someone finds or reports a defect in this project | `bugreports/<id>-<slug>.md` |
 | [KB article](user/kb-article.md) | User-facing | Users search for an error code or a known symptom | `docs/kb/<ERROR_CODE>.md` |
 | [Incident update](comms/incident-update.md) | Customer comms | An incident affects customers now | `comms/<date>-<slug>.md` |
