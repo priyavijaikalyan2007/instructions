@@ -94,6 +94,9 @@ Some platforms do not allow generated or AI-edited text. Each GTM template recor
   > **[REWRITE BY HAND]** <fill: the platform rule, in one sentence>. Rewrite this draft in your own words before you post it.
   ```
 
+- When the platform allows generated text only if it is not presented as human-written, also end the text with a disclosure line:
+  one plain sentence that says an AI tool helped draft it. The owner keeps the line unless they rewrite the whole text by hand.
+
 - In all other cases, write text that is ready to post. The row says "Allowed" or "No rule stated" with the source and date checked.
   For the project's own channels, such as a blog, newsletter, or press release, the row says "Own channel".
 
@@ -135,12 +138,12 @@ For example, a native app can keep its playbooks under `playbooks/<app-name>/`.
 | [Upstream bug](records/upstream-bug.md) | Short record | A defect in a dependency, platform, or vendor is reported to them | `bugreports/upstream/<project>-<slug>.md` |
 | [Research note](records/research-note.md) | Short record | A question needs cited sources and findings | `research/<date>-<topic>.md` |
 | [Runbook](records/runbook.md) | Short record | An operational task must be repeatable by someone on call | `runbooks/<service>-<task>.md` |
-| [Release notes](records/release-notes.md) | Short record | A version ships to users | `docs/releases/<version>.md` |
 | [Test playbook](records/test-playbook.md) | Short record | A manual test must be run the same way each time | `playbooks/<topic>.playbook.md` |
 | [How-to](user/how-to.md) | User-facing | A user needs to complete one task, or to get started | `docs/how-to/<task>.md` |
 | [User guide](user/user-guide.md) | User-facing | Users need to understand a feature and its settings | `docs/guides/<feature>.md` |
 | [Reference](user/reference.md) | User-facing | Users need exact details of an API, a command-line tool, or configuration | `docs/reference/<area>.md` |
 | [KB article](user/kb-article.md) | User-facing | Users search for an error code or a known symptom | `docs/kb/<ERROR_CODE>.md` |
+| [Release notes](user/release-notes.md) | User-facing | A version ships to users | `docs/releases/<version>.md` |
 | [Incident update](comms/incident-update.md) | Customer comms | An incident affects customers now | `comms/<date>-<slug>.md` |
 | [Known issue](comms/known-issue.md) | Customer comms | A confirmed defect affects users and no incident is active | `comms/<date>-<slug>.md` |
 | [Deprecation notice](comms/deprecation-notice.md) | Customer comms | A feature, API, or version will change incompatibly or be removed | `comms/<date>-<slug>.md` |

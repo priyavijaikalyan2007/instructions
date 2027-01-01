@@ -170,4 +170,10 @@ Owner approved phase 1 on 1 January 2027.
 All 39 templates are in instructions/documents/. See document-templates-phase-2-plan.md.
 Platform limits were read on 1 January 2027; check them again after about 90 days. Read X limits and confirm the Reddit rule in a browser: their help pages refused automated access.
 DOCUMENTATION.md has one Windows-1252 byte on line 21, left unchanged.
-Next: owner review of phase 2.
+
+## 2 January 2027: Reddit disclosure and release notes class
+
+Owner answers to the phase 2 questions: Reddit drafts keep the rewrite warning and also end with a disclosure line.
+Release notes moved from records/ to user/ and follow the user-facing order. ADR-016.
+The owner confirmed the general disclosure rule in DOCUMENTS.md, when the line may be dropped, and the release notes section mapping.
+Still open: read X limits and confirm the Reddit rule in a browser, and decide on the DOCUMENTATION.md byte.

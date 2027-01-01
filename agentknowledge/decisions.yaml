@@ -260,3 +260,18 @@
     - instructions/documents/DOCUMENTS.md
     - instructions/documents/gtm/show-hn.md
     - scripts/tests/test_document_templates.py
+- id: ADR-016
+  title: Add a disclosure line to Reddit drafts and make release notes user-facing
+  date: 2027-01-02
+  status: Accepted
+  context: >-
+    Reddit allows AI content only when it does not present itself as human-generated (rule not yet confirmed against
+    the page text). The owner decided that Reddit drafts carry both a [REWRITE BY HAND] warning and a disclosure line,
+    and that release notes are user-facing, not a short record. The owner also confirmed these agent proposals: DOCUMENTS.md
+    applies the disclosure rule to any platform with Reddit's condition; the owner keeps the line unless they rewrite the
+    whole post by hand; release notes map New and Improved to How to use it, breaking changes, deprecations, and known
+    issues to Watch out for, and fixes and security fixes to Details, with no Open questions section.
+  files:
+    - instructions/documents/DOCUMENTS.md
+    - instructions/documents/gtm/reddit.md
+    - instructions/documents/user/release-notes.md

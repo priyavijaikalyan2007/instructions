@@ -39,7 +39,7 @@ Verify the published output and its links, not only the source file's existence.
 
 ## Documentation Categories
 
-Write each page from a [document template](documents/DOCUMENTS.md): [how-to](documents/user/how-to.md), [user guide](documents/user/user-guide.md), [reference](documents/user/reference.md), [KB article](documents/user/kb-article.md), or [release notes](documents/records/release-notes.md).
+Write each page from a [document template](documents/DOCUMENTS.md): [how-to](documents/user/how-to.md), [user guide](documents/user/user-guide.md), [reference](documents/user/reference.md), [KB article](documents/user/kb-article.md), or [release notes](documents/user/release-notes.md).
 The locations below take priority over the template output paths.
 
 ### 1. Product Documentation (End User)

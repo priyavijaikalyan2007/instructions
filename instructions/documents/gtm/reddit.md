@@ -7,7 +7,7 @@ File GUID: 13f7e308-6643-4d3a-9fe1-acb2da2c0eaa
 Created: 2027
 -->
 
-<!-- AGENT: GTM template for Reddit posts: subreddit rules, value-first post and first comment marked for rewrite, and limits with sources. -->
+<!-- AGENT: GTM template for Reddit posts: subreddit rules, value-first post and first comment marked for rewrite, an AI disclosure line, and limits with sources. -->
 
 # Reddit template
 
@@ -30,7 +30,8 @@ Sources for the rules below, looked up on 2027-01-01:
 A research pass read these pages, but a second check could not reach them, so this summary is not confirmed against the page text:
 Reddit generally allows AI content, subject to each community's rules. It does not allow AI content that presents itself as human-generated,
 and communities can prohibit it. Read the pages in a browser to confirm before you rely on this.
-Because the rule restricts generated text, the post and the first comment carry a warning to rewrite them by hand.
+Because the rule restricts generated text, the post and the first comment carry a warning to rewrite them by hand,
+and the post ends with a line that says an AI tool helped draft it.
 
 <!-- template:start -->
 <!--
@@ -78,6 +79,12 @@ Related: <fill: MESSAGING.md and the launch kit index>
 
 <fill: draft body>
 
+### Disclosure line
+
+<!-- guide: One plain sentence at the end of the body, so that the post does not present generated text as human-written. Keep it unless the owner rewrote the whole post by hand. The owner decides. -->
+
+<fill: one sentence saying that an AI tool helped draft this post>
+
 ## First comment
 
 > **[REWRITE BY HAND]** Reddit does not allow AI content that presents itself as human-generated, and subreddits can prohibit it. Rewrite this draft in your own words before you post it.
@@ -113,9 +120,9 @@ Related: <fill: MESSAGING.md and the launch kit index>
 | Title length | Set by each subreddit; no sitewide value stated | <fill: link to the subreddit rules> | <fill: YYYY-MM-DD> |
 | Body length | 40,000 characters, or 80,000 with Reddit Premium | <fill: link to the post body help> | <fill: YYYY-MM-DD> |
 | Own business links | Be thoughtful about how often you post them | <fill: link to the spam policy> | <fill: YYYY-MM-DD> |
-| Generated text | Restricted: allowed unless it presents itself as human-generated, and subject to each subreddit's rules; see the Subreddits table | <fill: link to the AI content help> | <fill: YYYY-MM-DD> |
+| Generated text | Restricted: allowed unless it presents itself as human-generated, and subject to each subreddit's rules; see the Subreddits table. Drafts carry the rewrite warning and end with the disclosure line | <fill: link to the AI content help> | <fill: YYYY-MM-DD> |
 
 ## Disclosures
 
-<!-- guide: Say in the post that you are the maker. Reddit's AI label does not appear on text-only posts, so any AI disclosure must be in the text. Also list affiliations and sample data in images. -->
+<!-- guide: Say in the post that you are the maker. Reddit's AI label does not appear on text-only posts, so the AI disclosure is the disclosure line in the body. Also list affiliations and sample data in images. -->
 <!-- template:end -->

@@ -53,6 +53,8 @@ These choices were made while writing this specification. The owner has not yet 
 | Repository test | The unit test in the Repository checks section. |
 | Creative assets link | CREATIVE_ASSETS.md links to the launch kit and video script templates. |
 | Rewrite warning | The marker `[REWRITE BY HAND]` in a blockquote above each draft, only where the cited rule forbids or restricts generated text. "No rule stated" and "Own channel" drafts are ready to post. |
+| Disclosure line (2 January 2027) | Where a platform allows generated text only if it is not presented as human-written, such as Reddit, the draft also ends with one sentence saying an AI tool helped draft it. The owner keeps it unless they rewrite the whole text by hand. |
+| Release notes class (2 January 2027) | User-facing, not a short record. The notes are published to users, so they use the user-facing order and the metadata comment. |
 | Delivery | Two phases. Phase 1 writes DOCUMENTS.md, the repository test, and one template for each class for owner review. Phase 2 writes the other 33 templates. |
 
 ## Layout
@@ -64,8 +66,8 @@ instructions/documents/
   full/                        prd.md, technical-design.md, strategy-analysis.md, user-journey.md,
                                manual-test-plan.md, postmortem.md, faq.md
   records/                     implementation-plan.md, review.md, bug-report.md, upstream-bug.md,
-                               research-note.md, runbook.md, release-notes.md, test-playbook.md
-  user/                        how-to.md, user-guide.md, reference.md, kb-article.md
+                               research-note.md, runbook.md, test-playbook.md
+  user/                        how-to.md, user-guide.md, reference.md, kb-article.md, release-notes.md
   comms/                       incident-update.md, known-issue.md, deprecation-notice.md, support-reply.md
   gtm/                         launch-kit.md, press-release.md, blog-post.md, web-email-copy.md, newsletter.md,
                                video-script.md, show-hn.md, reddit.md, x.md, linkedin.md, instagram-meta.md,
@@ -186,7 +188,6 @@ Every short record runs Summary, its body, then Open questions. It has no append
 | Upstream bug filing | `bugreports/upstream/<project>-<slug>.md` | Where to file and the search for existing issues; the upstream issue template followed over ours; Minimal reproduction; Versions and environment; Expected and actual; What was ruled out; Workaround; Redaction of secrets, customer data, and internal URLs; Filed link and link to the internal bug report | Draft, Approved, Filed, Resolved upstream |
 | Research note | `research/<date>-<topic>.md` | Question; Sources (source, type, date accessed, reliability); Findings with citations; Interpretation, labeled; Gaps and confidence; Implications | Draft, Final |
 | Runbook | `runbooks/<service>-<task>.md` | When to use it; Access needed, with secrets kept in the secret store; Safety (blast radius, approval) before the steps; Steps (command, expected result, action on a different result); Verify; Rollback; Escalation | Current, Superseded |
-| Release notes | `docs/releases/<version>.md` | Version and date; New; Improved; Fixed; Breaking changes and what to do; Deprecations; Known issues; Security fixes. `CHANGELOG.md` stays the developer record. | Draft, Published |
 | Test playbook | `playbooks/<topic>.playbook.md` | Links to the test plan and requirement IDs; Preconditions (build, device, accounts, sample data, reset); Steps (number, action, expected result, requirement ID); Cleanup; Results log (date, tester, build, device, result for each step, bug links) | Current, Superseded |
 
 The owner approves an upstream bug filing before an agent files it.
@@ -204,6 +205,7 @@ Every example runs against the stated version. Screenshots use sample data. DOCU
 | User guide | `docs/guides/<feature>.md` | What the feature does, who uses it, when not to | Key terms, then common tasks or links to how-tos | Permissions; data effects; limits | Settings; behaviors; keyboard and accessibility; troubleshooting |
 | Reference | `docs/reference/<area>.md` | Scope and version | Minimal working example; how to read an entry | Authentication; rate limits; breaking-change policy; deprecated items | One entry per endpoint, command, or option: synopsis, parameters (name, type, required, default, description), output, errors (code, meaning, fix), example |
 | KB article | `docs/kb/<ERROR_CODE>.md` or `docs/kb/<id>-<slug>.md` | Symptoms: exact message and code, where it appears | Resolution steps | Workaround and its caveats | Cause; Applies to; Status (fixed in a version or under investigation); More information; related articles |
+| Release notes | `docs/releases/<version>.md` | The main change, any action users must take, date and platforms | New; Improved | Breaking changes and what to do; Deprecations; Known issues | Fixed; Security fixes; related. `CHANGELOG.md` stays the developer record. |
 
 The how-to template has a getting-started variant that reaches a first success without options.
 A generated reference, such as one from OpenAPI, is wrapped by the template and not rewritten by hand.
@@ -252,7 +254,7 @@ The owner approves each item before it is posted.
 | Newsletter | Subject; Preheader; Opening line; Lead story; Two to four short items (headline, two sentences, link); What is next; Plain-text version; Legal footer |
 | Video script | Lengths, aspect ratios, and edits; Scene table (timecode, duration, visual, narration, on-screen text, audio); Scenes in the short edit; Caption files; Disclosures |
 | Show HN | Eligibility against the Show HN rules; Title `Show HN: <Name> – <what it does>`; URL to the product or repository without a sign-up wall; Maker's first comment (why, how it works, what is hard, an open question, how to try it, license and price). Hacker News does not allow generated text, so the title and comment are drafts with a rewrite warning. No marketing language; No request for votes; Be present to answer |
-| Reddit | Table for each subreddit (rules and date checked, self-promotion policy, flair, title variant); Body that gives value first and discloses the maker; First comment |
+| Reddit | Table for each subreddit (rules and date checked, self-promotion policy, flair, title variant); Body that gives value first and discloses the maker; Disclosure line for AI help; First comment |
 | X | Single post; Optional thread of numbered posts that each stand alone; Media and alt text; Link placement; Tag accounts only with permission |
 | LinkedIn | Hook in the first two lines before "see more"; Story; Call to action and link; Media; At most three hashtags |
 | Instagram and Meta | Asset brief link; Formats (feed 4:5, reel or story 9:16); First caption line; Caption; Call to action (link in bio or link sticker); Hashtags; Alt text; Burned-in captions |
