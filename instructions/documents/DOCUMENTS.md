@@ -132,6 +132,8 @@ For example, a native app can keep its playbooks under `playbooks/<app-name>/`.
 | [Implementation plan](records/implementation-plan.md) | Short record | Approved requirements or a design need ordered tasks before code | `specs/<topic>.plan.md` |
 | [Review](records/review.md) | Short record | Code, a document, or a system needs a recorded review or audit | `reviews/<date>-<topic>.md` |
 | [Bug report](records/bug-report.md) | Short record | Someone finds or reports a defect in this project | `bugreports/<id>-<slug>.md` |
+| [Upstream bug](records/upstream-bug.md) | Short record | A defect in a dependency, platform, or vendor is reported to them | `bugreports/upstream/<project>-<slug>.md` |
+| [Research note](records/research-note.md) | Short record | A question needs cited sources and findings | `research/<date>-<topic>.md` |
 | [KB article](user/kb-article.md) | User-facing | Users search for an error code or a known symptom | `docs/kb/<ERROR_CODE>.md` |
 | [Incident update](comms/incident-update.md) | Customer comms | An incident affects customers now | `comms/<date>-<slug>.md` |
 | [Show HN](gtm/show-hn.md) | GTM | People can try the product now and the maker will answer questions | `marketing/<product>/show-hn.md` |
