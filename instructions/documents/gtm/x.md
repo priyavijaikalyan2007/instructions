@@ -7,7 +7,7 @@ File GUID: f1ae353a-e449-4ff3-83b0-9ccb7b1611f8
 Created: 2027
 -->
 
-<!-- AGENT: GTM template for X posts: a single post, an optional thread, link placement, media with alt text, and limits to verify. -->
+<!-- AGENT: GTM template for X posts: a single post, an optional thread, link placement, media with alt text, and limits with sources. -->
 
 # X template
 
@@ -21,13 +21,12 @@ Created: 2027
 
 Read [DOCUMENTS.md](../DOCUMENTS.md) before you fill this template.
 
-On 2027-01-01, help.x.com refused automated access, so this template records no X limit, and the links below were not opened.
-Before you fill it, read these pages in a browser and fill each Platform limits row with its value and date:
-[how to post](https://help.x.com/en/using-x/how-to-post),
-[X rules](https://help.x.com/en/rules-and-policies/x-rules),
-[automation rules](https://help.x.com/en/rules-and-policies/x-automation), and
-[manipulated media policy](https://help.x.com/en/rules-and-policies/manipulated-media).
-Add the rewrite warning from DOCUMENTS.md above each draft if the rules forbid or restrict generated text.
+Sources for the limits below, read in a browser on 2027-01-02:
+[X Help: how to post](https://help.x.com/en/using-x/how-to-post),
+[X Help: automation rules](https://help.x.com/en/rules-and-policies/x-automation), and
+[X Help: authenticity](https://help.x.com/en/rules-and-policies/authenticity), where the manipulated media link now leads.
+These pages state no rule on generated text in posts that a person writes and posts, so drafts are ready to post.
+The authenticity policy forbids deceptive synthetic or manipulated media, and AI-powered automated reply bots need X's written approval.
 
 <!-- template:start -->
 <!--
@@ -53,7 +52,7 @@ Related: <fill: MESSAGING.md and the launch kit index>
 
 ## Single post
 
-<!-- guide: Read the current X rules before you write, and fill Platform limits first. If the rules forbid or restrict generated text, put the [REWRITE BY HAND] warning from DOCUMENTS.md above this draft and the thread. -->
+<!-- guide: Check the Generated text row first. If its date is more than about 90 days old, read the pages again. If the rules now forbid or restrict generated text, put the [REWRITE BY HAND] warning from DOCUMENTS.md above this draft and the thread. -->
 <!-- guide: One post that stands alone, within the post length in Platform limits. Tag an account only with its owner's permission. -->
 
 <fill: draft post>
@@ -90,14 +89,14 @@ Related: <fill: MESSAGING.md and the launch kit index>
 
 ## Platform limits
 
-<!-- guide: Read each value from the current help.x.com page. Write "Not stated" when the page does not give one. Check again when the date checked is more than about 90 days old. -->
+<!-- guide: Copy these rows from the current pages. Check them again when the date checked is more than about 90 days old. -->
 
 | Limit | Value | Source | Date checked |
 | --- | --- | --- | --- |
-| Post length | <fill: characters for the posting account> | <fill: link> | <fill: YYYY-MM-DD> |
-| Media per post | <fill: value> | <fill: link> | <fill: YYYY-MM-DD> |
-| Automated posting | <fill: rule> | <fill: link to the automation rules> | <fill: YYYY-MM-DD> |
-| Generated text | <fill: Allowed, Not allowed, Restricted, or No rule stated> | <fill: link> | <fill: YYYY-MM-DD> |
+| Post length | 280 characters, or up to 4,000 with X Premium or a qualifying X subscription | <fill: link to how to post> | <fill: YYYY-MM-DD> |
+| Media per post | Up to 4 items in total: photos, a GIF, or a video | <fill: link to how to post> | <fill: YYYY-MM-DD> |
+| Automated posting | Only through the X API, never by scripting the website. AI-powered reply bots need X's prior written approval. | <fill: link to the automation rules> | <fill: YYYY-MM-DD> |
+| Generated text | No rule stated for text. Deceptive synthetic or manipulated media is not allowed. | <fill: link to the authenticity policy> | <fill: YYYY-MM-DD> |
 
 ## Disclosures
 

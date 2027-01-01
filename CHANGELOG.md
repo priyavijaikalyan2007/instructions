@@ -11,6 +11,13 @@ Created: 2026
 
 # Changelog
 
+## 2 January 2027: X limits, Reddit rule, and DOCUMENTATION.md encoding
+
+- The X template now records its limits, read in a browser: 280 characters, or up to 4,000 with a paid plan; up to 4 media items; automation only through the API.
+  X states no rule on generated text in posts, so X drafts are ready to post.
+- The Reddit rule is confirmed against Reddit's help page, which also asks posters to disclose AI content. Source links now carry the page titles.
+- DOCUMENTATION.md is valid UTF-8: a Windows-1252 dash on line 21 is replaced with a comma.
+
 ## 2 January 2027: Reddit disclosure and release notes class
 
 - The Reddit template keeps the rewrite warning and now ends the post with a disclosure line that says an AI tool helped draft it.

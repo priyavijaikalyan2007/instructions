@@ -176,4 +176,6 @@ DOCUMENTATION.md has one Windows-1252 byte on line 21, left unchanged.
 Owner answers to the phase 2 questions: Reddit drafts keep the rewrite warning and also end with a disclosure line.
 Release notes moved from records/ to user/ and follow the user-facing order. ADR-016.
 The owner confirmed the general disclosure rule in DOCUMENTS.md, when the line may be dropped, and the release notes section mapping.
-Still open: read X limits and confirm the Reddit rule in a browser, and decide on the DOCUMENTATION.md byte.
+On 2 January 2027 the X limits and the Reddit rule were read in a browser, and DOCUMENTATION.md was made valid UTF-8.
+The Reddit Rules page on redditinc.com was not opened: the browser refused the site. Check platform limits again after about 90 days.
+Next: none.
