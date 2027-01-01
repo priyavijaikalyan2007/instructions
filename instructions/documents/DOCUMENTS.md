@@ -125,6 +125,8 @@ For example, a native app can keep its playbooks under `playbooks/<app-name>/`.
 | [PRD](full/prd.md) | Full document | A feature needs agreed requirements before design starts | `specs/<topic>.prd.md` |
 | [Technical design](full/technical-design.md) | Full document | A change needs an agreed technical approach before implementation | `specs/<topic>.design.md` |
 | [Strategy analysis](full/strategy-analysis.md) | Full document | The owner needs a recommendation between options | `analysis/<date>-<topic>.md` |
+| [User journey](full/user-journey.md) | Full document | A flow across screens or steps needs agreement before design or testing | `specs/<journey>.journey.md` |
+| [Manual test plan](full/manual-test-plan.md) | Full document | A release or feature needs planned manual testing | `playbooks/<topic>.test-plan.md` |
 | [Bug report](records/bug-report.md) | Short record | Someone finds or reports a defect in this project | `bugreports/<id>-<slug>.md` |
 | [KB article](user/kb-article.md) | User-facing | Users search for an error code or a known symptom | `docs/kb/<ERROR_CODE>.md` |
 | [Incident update](comms/incident-update.md) | Customer comms | An incident affects customers now | `comms/<date>-<slug>.md` |
