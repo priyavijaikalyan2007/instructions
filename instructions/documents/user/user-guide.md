@@ -33,7 +33,7 @@ Related: <fill: how-to pages, reference, and KB articles>
 
 # <fill: feature>
 
-<!-- guide: Check every statement against the stated version. Screenshots use sample data. The verified-fact rules in instructions/DOCUMENTATION.md apply. -->
+<!-- guide: Check every statement against the stated version. Screenshots use sample data. The verified-fact rules in instructions/DOCUMENTATION.md apply. When you could not run them, say so in the Version line and keep the status Draft until someone does. -->
 
 ## What this is for
 

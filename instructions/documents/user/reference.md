@@ -33,7 +33,7 @@ Related: <fill: how-to pages, user guides, and KB articles>
 
 # <fill: area> reference
 
-<!-- guide: Run every example against the stated version. The verified-fact rules in instructions/DOCUMENTATION.md apply. -->
+<!-- guide: Run every example against the stated version. The verified-fact rules in instructions/DOCUMENTATION.md apply. When you could not run them, say so in the Version line and keep the status Draft until someone does. -->
 
 ## What this is for
 

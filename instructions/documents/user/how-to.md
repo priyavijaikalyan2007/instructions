@@ -33,7 +33,7 @@ Related: <fill: user guide, reference, and KB articles>
 
 # How to <fill: task>
 
-<!-- guide: Run every step and example against the stated version. Screenshots use sample data. The verified-fact rules in instructions/DOCUMENTATION.md apply. -->
+<!-- guide: Run every step and example against the stated version. Screenshots use sample data. The verified-fact rules in instructions/DOCUMENTATION.md apply. When you could not run them, say so in the Version line and keep the status Draft until someone does. -->
 <!-- guide: For a getting-started page, use the title "Get started with" and the product name, reach one first success with the defaults, and move every option to Details. -->
 
 ## What this is for
