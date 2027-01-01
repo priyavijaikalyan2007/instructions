@@ -119,6 +119,8 @@ For example, a native app can keep its playbooks under `playbooks/<app-name>/`.
 
 | Template | Class | Use when | Output |
 | --- | --- | --- | --- |
+| [Product overview](setup/product-overview.md) | Setup | The project needs one description of the product, its users, and how success is measured | `PRODUCT.md` |
+| [Architecture overview](setup/architecture-overview.md) | Setup | The project needs one current description of its components, data, and deployment | `ARCHITECTURE.md` |
 | [Messaging and positioning](setup/messaging.md) | Setup | The product needs one source of audience, promise, proof, and story for all launch material | `MESSAGING.md` |
 | [PRD](full/prd.md) | Full document | A feature needs agreed requirements before design starts | `specs/<topic>.prd.md` |
 | [Bug report](records/bug-report.md) | Short record | Someone finds or reports a defect in this project | `bugreports/<id>-<slug>.md` |
