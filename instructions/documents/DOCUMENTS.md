@@ -137,6 +137,9 @@ For example, a native app can keep its playbooks under `playbooks/<app-name>/`.
 | [Runbook](records/runbook.md) | Short record | An operational task must be repeatable by someone on call | `runbooks/<service>-<task>.md` |
 | [Release notes](records/release-notes.md) | Short record | A version ships to users | `docs/releases/<version>.md` |
 | [Test playbook](records/test-playbook.md) | Short record | A manual test must be run the same way each time | `playbooks/<topic>.playbook.md` |
+| [How-to](user/how-to.md) | User-facing | A user needs to complete one task, or to get started | `docs/how-to/<task>.md` |
+| [User guide](user/user-guide.md) | User-facing | Users need to understand a feature and its settings | `docs/guides/<feature>.md` |
+| [Reference](user/reference.md) | User-facing | Users need exact details of an API, a command-line tool, or configuration | `docs/reference/<area>.md` |
 | [KB article](user/kb-article.md) | User-facing | Users search for an error code or a known symptom | `docs/kb/<ERROR_CODE>.md` |
 | [Incident update](comms/incident-update.md) | Customer comms | An incident affects customers now | `comms/<date>-<slug>.md` |
 | [Show HN](gtm/show-hn.md) | GTM | People can try the product now and the maker will answer questions | `marketing/<product>/show-hn.md` |
