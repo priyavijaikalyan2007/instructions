@@ -21,14 +21,16 @@ Created: 2027
 
 Read [DOCUMENTS.md](../DOCUMENTS.md) before you fill this template.
 
-Rules were read on 2027-01-01 from
+Sources for the rules below, looked up on 2027-01-01:
 [Reddit rules](https://redditinc.com/policies/reddit-rules),
 [Reddit spam policy](https://support.reddithelp.com/hc/en-us/articles/360043504051),
 [Reddit Help: AI content](https://support.reddithelp.com/hc/en-us/articles/41180423371156),
 [Reddit Help: community AI rules](https://support.reddithelp.com/hc/en-us/articles/54521110412692), and
 [Reddit Help: post body length](https://support.reddithelp.com/hc/en-us/articles/360043034412).
-Reddit says AI content is "generally allowed on Reddit – subject to each community's specific rules". It is not allowed when it presents itself as human-generated,
-and communities can prohibit it. So the post and the first comment carry a warning to rewrite them by hand.
+On that date these pages refused automated reading, so this summary comes from a research pass and was not confirmed against the page text:
+Reddit generally allows AI content, subject to each community's rules. It does not allow AI content that presents itself as human-generated,
+and communities can prohibit it. Read the pages in a browser to confirm before you rely on this.
+Because the rule restricts generated text, the post and the first comment carry a warning to rewrite them by hand.
 
 <!-- template:start -->
 <!--
@@ -54,7 +56,7 @@ Related: <fill: MESSAGING.md and the launch kit index>
 
 ## Subreddits
 
-<!-- guide: Read each subreddit's rules and wiki on the day you fill this. Drop a subreddit whose rules forbid the post, self-promotion, or AI content that you plan to use. Reddit asks makers to "participate authentically in communities where you have a personal interest". -->
+<!-- guide: Read each subreddit's rules and wiki on the day you fill this. Drop a subreddit whose rules forbid the post, self-promotion, or AI content that you plan to use. Post only in communities where you take part and have a real interest. -->
 
 | Subreddit | Rules link and date checked | Self-promotion rule | Generated-text rule | Flair | Title variant |
 | --- | --- | --- | --- | --- | --- |

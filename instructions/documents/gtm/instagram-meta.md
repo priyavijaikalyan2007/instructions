@@ -67,7 +67,7 @@ Related: <fill: MESSAGING.md, the launch kit index, and the asset briefs>
 
 ### Caption
 
-<!-- guide: The rest of the caption. Short paragraphs. Links in captions are not clickable, so point to the link in bio or a link sticker. -->
+<!-- guide: The rest of the caption, in short paragraphs. Point readers to the link in bio or a link sticker for the link. -->
 
 ### Hashtags
 
@@ -91,7 +91,7 @@ Related: <fill: MESSAGING.md, the launch kit index, and the asset briefs>
 
 ## Assets
 
-<!-- guide: Video must have burned-in captions, because many people watch without sound. -->
+<!-- guide: Video must have burned-in captions. -->
 
 | File | Size | Alt text | Order |
 | --- | --- | --- | --- |

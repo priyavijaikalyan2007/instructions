@@ -21,7 +21,7 @@ Created: 2027
 
 Read [DOCUMENTS.md](../DOCUMENTS.md) before you fill this template.
 
-On 2027-01-01, help.x.com refused automated access, so this template records no X limit.
+On 2027-01-01, help.x.com refused automated access, so this template records no X limit, and the links below were not opened.
 Before you fill it, read these pages in a browser and fill each Platform limits row with its value and date:
 [how to post](https://help.x.com/en/using-x/how-to-post),
 [X rules](https://help.x.com/en/rules-and-policies/x-rules),
@@ -53,6 +53,7 @@ Related: <fill: MESSAGING.md and the launch kit index>
 
 ## Single post
 
+<!-- guide: Read the current X rules before you write, and fill Platform limits first. If the rules forbid or restrict generated text, put the [REWRITE BY HAND] warning from DOCUMENTS.md above this draft and the thread. -->
 <!-- guide: One post that stands alone, within the post length in Platform limits. Tag an account only with its owner's permission. -->
 
 <fill: draft post>

@@ -168,7 +168,6 @@ Owner approved phase 1 on 1 January 2027.
 ## 1 January 2027: document templates, phase 2
 
 All 39 templates are in instructions/documents/. See document-templates-phase-2-plan.md.
-Platform limits were read on 1 January 2027; check them again after about 90 days. X limits must be read in a browser: help.x.com refused automated access.
-Existing Monoleaf kit: its Product Hunt and Show HN comments are agent-drafted, which those platforms forbid, and its LinkedIn post and Product Hunt description omit the Mac-only limit on write-back.
+Platform limits were read on 1 January 2027; check them again after about 90 days. X limits and the Reddit rule must be read in a browser: those help pages refused automated access.
 DOCUMENTATION.md has one Windows-1252 byte on line 21, left unchanged.
 Next: owner review of phase 2.

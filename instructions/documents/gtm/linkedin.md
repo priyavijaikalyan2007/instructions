@@ -22,8 +22,9 @@ Created: 2027
 Read [DOCUMENTS.md](../DOCUMENTS.md) before you fill this template.
 
 Rules were read on 2027-01-01 from
-[LinkedIn Help: posts](https://www.linkedin.com/help/linkedin/answer/a528176) and
-[LinkedIn Professional Community Policies](https://www.linkedin.com/legal/professional-community-policies).
+[LinkedIn Help: posts](https://www.linkedin.com/help/linkedin/answer/a528176),
+[LinkedIn Professional Community Policies](https://www.linkedin.com/legal/professional-community-policies), and
+[LinkedIn Help: prohibited software and extensions](https://www.linkedin.com/help/linkedin/answer/a1341387).
 LinkedIn states no rule for AI-written text. It bans automation tools and artificial engagement, so a person posts by hand.
 
 <!-- template:start -->
@@ -88,7 +89,7 @@ Related: <fill: MESSAGING.md and the launch kit index>
 | --- | --- | --- | --- |
 | Post length | 3,000 characters | <fill: link to the posts help> | <fill: YYYY-MM-DD> |
 | Text before "see more" | Not stated | <fill: link to the posts help> | <fill: YYYY-MM-DD> |
-| Automation | Not allowed: no bots, automation tools, or AI agents that automate activity | <fill: link to the policies> | <fill: YYYY-MM-DD> |
+| Automation | Not allowed: no bots, automation tools, or AI agents that automate activity | <fill: link to the prohibited software help> | <fill: YYYY-MM-DD> |
 | Synthetic media | Disclose media that shows a person saying something they did not say | <fill: link to the policies> | <fill: YYYY-MM-DD> |
 | Generated text | No rule stated | <fill: link to the policies> | <fill: YYYY-MM-DD> |
 

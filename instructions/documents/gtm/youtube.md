@@ -23,6 +23,7 @@ Read [DOCUMENTS.md](../DOCUMENTS.md) before you fill this template.
 
 Limits were read on 2027-01-01 from
 [YouTube Help: titles and descriptions](https://support.google.com/youtube/answer/57404),
+[YouTube Help: tags](https://support.google.com/youtube/answer/146402),
 [YouTube Help: thumbnails](https://support.google.com/youtube/answer/72431), and
 [YouTube Help: disclosing altered or synthetic content](https://support.google.com/youtube/answer/14328491).
 YouTube lists AI help with a script, title, or thumbnail as production assistance that needs no disclosure.
@@ -58,7 +59,7 @@ Related: <fill: the video script, MESSAGING.md, and the launch kit index>
 
 ### Description
 
-<!-- guide: Two lines with the hook and the main link, because they show before "more". Then chapters with timestamps starting at 0:00, other links, and disclosures. -->
+<!-- guide: Start with two lines that hold the hook and the main link. Then chapters with timestamps starting at 0:00, other links, and disclosures. -->
 
 ### Tags
 
@@ -114,7 +115,7 @@ Related: <fill: the video script, MESSAGING.md, and the launch kit index>
 | --- | --- | --- | --- |
 | Title | 100 characters | <fill: link to the titles and descriptions help> | <fill: YYYY-MM-DD> |
 | Description | 5,000 characters | <fill: link to the titles and descriptions help> | <fill: YYYY-MM-DD> |
-| Tags | Not stated | <fill: link> | <fill: YYYY-MM-DD> |
+| Tags | Not stated | <fill: link to the tags help> | <fill: YYYY-MM-DD> |
 | Thumbnail | JPG or PNG, 3840 by 2160 pixels recommended with at least 640 pixels wide, 16:9, verified account needed | <fill: link to the thumbnail help> | <fill: YYYY-MM-DD> |
 | AI disclosure | Required for realistic content that AI altered or generated | <fill: link to the altered or synthetic content help> | <fill: YYYY-MM-DD> |
 | Generated text | Allowed: AI help with a script or title is production assistance | <fill: link to the altered or synthetic content help> | <fill: YYYY-MM-DD> |
