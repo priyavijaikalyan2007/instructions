@@ -1,0 +1,104 @@
+<!--
+SPDX-FileCopyrightText: 2027 Priya Vijai Kalyan <priyavijai.kalyan2007@proton.me>
+SPDX-FileCopyrightText: 2027 Outcrop Inc
+SPDX-License-Identifier: MIT
+Repository: instructions
+File GUID: f1ae353a-e449-4ff3-83b0-9ccb7b1611f8
+Created: 2027
+-->
+
+<!-- AGENT: GTM template for X posts: a single post, an optional thread, link placement, media with alt text, and limits to verify. -->
+
+# X template
+
+| Field | Value |
+| --- | --- |
+| Class | GTM |
+| Use when | Announcing on X |
+| Not for | Long explanations. Use the blog post template and link to it. |
+| Output | `marketing/<product>/x.md` |
+| Budget | Set by the platform limits |
+
+Read [DOCUMENTS.md](../DOCUMENTS.md) before you fill this template.
+
+On 2027-01-01, help.x.com refused automated access, so this template records no X limit.
+Before you fill it, read these pages in a browser and fill each Platform limits row with its value and date:
+[how to post](https://help.x.com/en/using-x/how-to-post),
+[X rules](https://help.x.com/en/rules-and-policies/x-rules),
+[automation rules](https://help.x.com/en/rules-and-policies/x-automation), and
+[manipulated media policy](https://help.x.com/en/rules-and-policies/manipulated-media).
+Add the rewrite warning from DOCUMENTS.md above each draft if the rules forbid or restrict generated text.
+
+<!-- template:start -->
+<!--
+Status: Draft
+Owner: <fill: person who approves and posts>
+Authors: <fill: authors, including the agent session>
+Updated: <fill: YYYY-MM-DD>
+Related: <fill: MESSAGING.md and the launch kit index>
+-->
+
+# X: <fill: product name>
+
+## Core message
+
+<!-- guide: Take each item from MESSAGING.md. Cite proof IDs. -->
+
+| Item | Content |
+| --- | --- |
+| Audience | <fill: who on X will care> |
+| Pain | <fill: the problem, in the audience's words> |
+| Promise | <fill: the outcome> |
+| Proof | <fill: proof IDs> |
+
+## Single post
+
+<!-- guide: One post that stands alone, within the post length in Platform limits. Tag an account only with its owner's permission. -->
+
+<fill: draft post>
+
+## Thread
+
+<!-- guide: Optional. Numbered posts, each of which makes sense when read alone. Delete this section when one post is enough. -->
+
+1. <fill: draft post>
+
+## Link placement
+
+<!-- guide: Where the link goes: in the single post, in the last post of the thread, or in a reply. Say why. -->
+
+## Claims check
+
+<!-- guide: Each fact in the posts, with its proof ID from MESSAGING.md or a verified fact with a source. Remove a claim that has no source. -->
+
+| Claim | Source |
+| --- | --- |
+| <fill: claim> | <fill: proof ID or verified fact with link> |
+
+## Call to action
+
+<!-- guide: The one thing that a reader should do. -->
+
+## Assets
+
+<!-- guide: Images or video for the post, each with alt text. -->
+
+| File | Size | Alt text | Order |
+| --- | --- | --- | --- |
+| <fill: path> | <fill: pixels or duration> | <fill: alt text> | <fill: number> |
+
+## Platform limits
+
+<!-- guide: Read each value from the current help.x.com page. Write "Not stated" when the page does not give one. Check again when the date checked is more than about 90 days old. -->
+
+| Limit | Value | Source | Date checked |
+| --- | --- | --- | --- |
+| Post length | <fill: characters for the posting account> | <fill: link> | <fill: YYYY-MM-DD> |
+| Media per post | <fill: value> | <fill: link> | <fill: YYYY-MM-DD> |
+| Automated posting | <fill: rule> | <fill: link to the automation rules> | <fill: YYYY-MM-DD> |
+| Generated text | <fill: Allowed, Not allowed, Restricted, or No rule stated> | <fill: link> | <fill: YYYY-MM-DD> |
+
+## Disclosures
+
+<!-- guide: Synthetic or manipulated media, sample data in images, affiliations, and paid partnerships. Write "None, because" when there are none. -->
+<!-- template:end -->

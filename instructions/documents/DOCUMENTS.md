@@ -152,6 +152,9 @@ For example, a native app can keep its playbooks under `playbooks/<app-name>/`.
 | [Newsletter](gtm/newsletter.md) | GTM | Sending a periodic update to subscribers | `marketing/<product>/newsletter-<date>.md` |
 | [Video script](gtm/video-script.md) | GTM | A launch needs a video | `marketing/<product>/video-script.md` |
 | [Show HN](gtm/show-hn.md) | GTM | People can try the product now and the maker will answer questions | `marketing/<product>/show-hn.md` |
+| [Reddit](gtm/reddit.md) | GTM | A launch fits the rules of specific subreddits | `marketing/<product>/reddit.md` |
+| [X](gtm/x.md) | GTM | Announcing on X | `marketing/<product>/x.md` |
+| [LinkedIn](gtm/linkedin.md) | GTM | Announcing on LinkedIn | `marketing/<product>/linkedin.md` |
 | [Instagram and Meta](gtm/instagram-meta.md) | GTM | A launch has visual assets for Instagram or Facebook | `marketing/<product>/instagram-meta.md` |
 | [YouTube](gtm/youtube.md) | GTM | Uploading a launch video to YouTube | `marketing/<product>/youtube.md` |
 | [Product Hunt](gtm/product-hunt.md) | GTM | Launching on Product Hunt | `marketing/<product>/product-hunt.md` |
