@@ -145,6 +145,9 @@ For example, a native app can keep its playbooks under `playbooks/<app-name>/`.
 | [Known issue](comms/known-issue.md) | Customer comms | A confirmed defect affects users and no incident is active | `comms/<date>-<slug>.md` |
 | [Deprecation notice](comms/deprecation-notice.md) | Customer comms | A feature, API, or version will change incompatibly or be removed | `comms/<date>-<slug>.md` |
 | [Support reply](comms/support-reply.md) | Customer comms | Replying to one customer's report | `comms/<date>-<slug>.md` |
+| [Launch kit](gtm/launch-kit.md) | GTM | A launch uses more than one channel | `marketing/<product>/README.md` |
+| [Press release](gtm/press-release.md) | GTM | Announcing a launch to the press, or drafting working backwards with the FAQ | `marketing/<product>/press-release.md` |
+| [Blog post](gtm/blog-post.md) | GTM | Publishing an article on the project's own blog | `marketing/<product>/blog-<slug>.md` |
 | [Show HN](gtm/show-hn.md) | GTM | People can try the product now and the maker will answer questions | `marketing/<product>/show-hn.md` |
 
 ## Finishing checks
