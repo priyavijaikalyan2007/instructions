@@ -14,7 +14,7 @@ Created: 2026
 ## 1 January 2027: document templates, phase 2
 
 - Added the other 33 templates, for 39 in total: product and architecture overviews; technical design, strategy analysis, user journey, manual test plan, postmortem, and FAQ; implementation plan, review, upstream bug, research note, runbook, release notes, and test playbook; how-to, user guide, and reference; known issue, deprecation notice, and support reply; and launch kit, press release, blog post, web and email copy, newsletter, video script, Reddit, X, LinkedIn, Instagram and Meta, YouTube, and Product Hunt.
-- Recorded each platform's limits and generated-text rule from its own pages, read on 1 January 2027. Product Hunt forbids LLM-written comments and Reddit restricts AI text, so their drafts carry the rewrite warning. X limits are left to fill, and the Reddit rule is marked for confirmation, because those help pages refused automated access.
+- Recorded each platform's limits and generated-text rule from its own pages, read on 1 January 2027. Product Hunt forbids LLM-written comments and Reddit restricts AI text, so their drafts carry the rewrite warning. X limits are left to fill because help.x.com refused automated access. The Reddit rule is marked for confirmation because a second check could not reach its pages.
 - Added tests that each template's class matches its folder, its metadata form matches its class, its class headings appear in order, and short records have no appendices.
 - Linked TESTING.md, STRATEGY.md, DOCUMENTATION.md, SAAS.md, and CREATIVE_ASSETS.md to their templates.
 

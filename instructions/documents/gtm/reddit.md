@@ -27,7 +27,7 @@ Sources for the rules below, looked up on 2027-01-01:
 [Reddit Help: AI content](https://support.reddithelp.com/hc/en-us/articles/41180423371156),
 [Reddit Help: community AI rules](https://support.reddithelp.com/hc/en-us/articles/54521110412692), and
 [Reddit Help: post body length](https://support.reddithelp.com/hc/en-us/articles/360043034412).
-On that date these pages refused automated reading, so this summary comes from a research pass and was not confirmed against the page text:
+A research pass read these pages, but a second check could not reach them, so this summary is not confirmed against the page text:
 Reddit generally allows AI content, subject to each community's rules. It does not allow AI content that presents itself as human-generated,
 and communities can prohibit it. Read the pages in a browser to confirm before you rely on this.
 Because the rule restricts generated text, the post and the first comment carry a warning to rewrite them by hand.
