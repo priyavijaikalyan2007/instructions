@@ -1027,3 +1027,11 @@ User: Agreed on the Hacker News call. Depending on the target site, either gener
 
 Response: DOCUMENTS.md now sets the rule for each GTM template from a Generated text row in its platform limits. Where a platform forbids or restricts generated text, each draft carries a `[REWRITE BY HAND]` warning. Other drafts are ready to post.
 The Show HN template now drafts the title and first comment with that warning. A test requires the row in every GTM template.
+
+## 1 January 2027: document templates, phase 2
+
+User: Approved phase 1 and the phase 2 plan, and asked to run it in this session.
+
+Response: Added the other 33 templates, four structure tests, and five guide links. Platform limits and generated-text rules come from each platform's own pages.
+Product Hunt and Reddit drafts carry the rewrite warning. X limits are left to fill because its help pages refused automated access.
+A trial fill of 13 samples led to one template fix: user-facing documents say when their steps were not run against a build.

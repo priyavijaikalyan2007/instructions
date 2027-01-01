@@ -163,4 +163,12 @@ The assets repository keeps its existing profile. Its owner can reconfigure it w
 
 DOCUMENTS.md and one template for each class are in instructions/documents/. See document-templates-design.md and document-templates-plan.md.
 Generated text (decided 1 January 2027): each GTM template follows its platform rule. Where generated text is not allowed, drafts carry a `[REWRITE BY HAND]` warning and the owner decides what to post.
-Owner approved phase 1 on 1 January 2027. Next: execute document-templates-phase-2-plan.md.
+Owner approved phase 1 on 1 January 2027.
+
+## 1 January 2027: document templates, phase 2
+
+All 39 templates are in instructions/documents/. See document-templates-phase-2-plan.md.
+Platform limits were read on 1 January 2027; check them again after about 90 days. X limits must be read in a browser: help.x.com refused automated access.
+Existing Monoleaf kit: its Product Hunt and Show HN comments are agent-drafted, which those platforms forbid, and its LinkedIn post and Product Hunt description omit the Mac-only limit on write-back.
+DOCUMENTATION.md has one Windows-1252 byte on line 21, left unchanged.
+Next: owner review of phase 2.
