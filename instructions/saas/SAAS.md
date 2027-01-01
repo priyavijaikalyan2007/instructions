@@ -82,6 +82,7 @@ Create only the parts selected for current work. A backend-only service needs no
 Keep component-level tests with their backend, frontend, or native project. Root test/ contains cross-component workflows.
 Native clients and SDKs retain their locations even when they first appear after the web application ships.
 Keep user documentation in docs/, requirements in specs/, and operational procedures in playbooks/.
+Write requirements from the [PRD template](../documents/full/prd.md).
 
 Combined source ownership does not require combined deployment.
 The backend and frontend can initially ship together and later ship separately without moving their editable source.

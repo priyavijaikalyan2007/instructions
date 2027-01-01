@@ -1006,3 +1006,32 @@ Response: Asked four design questions. The owner chose a dedicated creative asse
 User: lgtm.
 
 Response: Added choices 9 Creative Assets and 10 Strategy and Research, with instructions/creative-assets/CREATIVE_ASSETS.md and instructions/strategy/STRATEGY.md. A strategy-only profile routes to WORKFLOW.md, LANGUAGE.md, COPYRIGHT_HEADER.md, KNOWLEDGE_ARCHITECTURE.md, and STRATEGY.md. Combined profiles keep the coding guides. Creative asset setup adds tool placeholders and a Brewfile checklist item. Strategy setup adds no operation scripts. The assets repository was not changed.
+
+## 31 December 2026: document templates design
+
+User: Every design, strategy, user journey, manual test plan, requirements, and user-facing document is different each time. Let's add a document template instruction with generic templates for each type of artifact. First walk through the types, then each format.
+
+Response: Proposed artifact types. The owner separated setup templates from ongoing work templates, set a main body of three to six pages with details in appendices, and excluded records that WORKFLOW.md already defines.
+
+User: Added user-facing structure (what this is for, how to use it, watch-outs, FAQ, details), GTM templates (press release, FAQ, marketing copy, blog post, Show HN, LinkedIn, Instagram and Meta, Product Hunt, Reddit, X, newsletters, YouTube), playbooks, postmortems, customer comms, outbound bug filings, and knowledge base articles. Pointed to the Monoleaf launch kit as an example.
+
+Response: Wrote instructions/maintenance/document-templates-design.md: 39 templates in six classes under instructions/documents/, one guide, copy markers, common parts, and length budgets. Choices made while writing are listed for owner confirmation.
+
+User: Approved the design choices and asked to run phase 1 in this session.
+
+Response: Added DOCUMENTS.md, six templates, a repository test, and guide links. A trial fill with Monoleaf, this library, and LITERATE_ERRORS.md examples led to four template fixes. The Hacker News guidelines forbid generated text, so the Show HN template is written as a brief and the maker writes the post. The owner has not yet chosen between a brief only and a brief with a labeled draft.
+
+## 1 January 2027: generated text in launch material
+
+User: Agreed on the Hacker News call. Depending on the target site, either generate the material directly or generate it with warnings to rewrite by hand. Then the user decides what to do.
+
+Response: DOCUMENTS.md now sets the rule for each GTM template from a Generated text row in its platform limits. Where a platform forbids or restricts generated text, each draft carries a `[REWRITE BY HAND]` warning. Other drafts are ready to post.
+The Show HN template now drafts the title and first comment with that warning. A test requires the row in every GTM template.
+
+## 1 January 2027: document templates, phase 2
+
+User: Approved phase 1 and the phase 2 plan, and asked to run it in this session.
+
+Response: Added the other 33 templates, four structure tests, and five guide links. Platform limits and generated-text rules come from each platform's own pages.
+Product Hunt and Reddit drafts carry the rewrite warning. X limits are left to fill because its help pages refused automated access.
+A trial fill of 13 samples led to one template fix: user-facing documents say when their steps were not run against a build.

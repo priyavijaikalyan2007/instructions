@@ -158,3 +158,16 @@ Choices 9 Creative Assets and 10 Strategy and Research select new target guides.
 A strategy-only profile routes to record and writing guides. Combined profiles keep the coding guides.
 Creative asset setup adds build, test, clean, run, and package placeholders and a Brewfile checklist item.
 The assets repository keeps its existing profile. Its owner can reconfigure it with choice 9.
+
+## 31 December 2026: document templates, phase 1
+
+DOCUMENTS.md and one template for each class are in instructions/documents/. See document-templates-design.md and document-templates-plan.md.
+Generated text (decided 1 January 2027): each GTM template follows its platform rule. Where generated text is not allowed, drafts carry a `[REWRITE BY HAND]` warning and the owner decides what to post.
+Owner approved phase 1 on 1 January 2027.
+
+## 1 January 2027: document templates, phase 2
+
+All 39 templates are in instructions/documents/. See document-templates-phase-2-plan.md.
+Platform limits were read on 1 January 2027; check them again after about 90 days. Read X limits and confirm the Reddit rule in a browser: their help pages refused automated access.
+DOCUMENTATION.md has one Windows-1252 byte on line 21, left unchanged.
+Next: owner review of phase 2.

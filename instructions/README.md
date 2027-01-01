@@ -25,6 +25,7 @@ These instructions cover Swift apps for macOS and iOS, Go and Rust tools, Java a
 Existing Python, SQL, CSS, and SCSS guidance also applies where those languages are used.
 Read [REPO.md](REPO.md) for shared repository operations.
 Select [PERSISTENCE.md](PERSISTENCE.md) for stored data and [UI_UX.md](UI_UX.md) for user-facing behavior.
+Use [document templates](documents/DOCUMENTS.md) for designs, requirements, plans, reviews, test plans, user documents, customer messages, and launch material.
 Load only relevant [component profiles](UI_UX_COMPONENTS.md#select-component-profiles), [keyboard details](frontend/KEYBOARD.md), and [pointer details](frontend/TOUCH.md).
 
 Some sections describe a .NET SaaS example. Apply those sections only when they match the changed target and project model.

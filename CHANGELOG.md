@@ -11,6 +11,22 @@ Created: 2026
 
 # Changelog
 
+## 1 January 2027: document templates, phase 2
+
+- Added the other 33 templates, for 39 in total: product and architecture overviews; technical design, strategy analysis, user journey, manual test plan, postmortem, and FAQ; implementation plan, review, upstream bug, research note, runbook, release notes, and test playbook; how-to, user guide, and reference; known issue, deprecation notice, and support reply; and launch kit, press release, blog post, web and email copy, newsletter, video script, Reddit, X, LinkedIn, Instagram and Meta, YouTube, and Product Hunt.
+- Recorded each platform's limits and generated-text rule from its own pages, read on 1 January 2027. Product Hunt forbids LLM-written comments and Reddit restricts AI text, so their drafts carry the rewrite warning. X limits are left to fill because help.x.com refused automated access. The Reddit rule is marked for confirmation because a second check could not reach its pages.
+- Added tests that each template's class matches its folder, its metadata form matches its class, its class headings appear in order, and short records have no appendices.
+- Linked TESTING.md, STRATEGY.md, DOCUMENTATION.md, SAAS.md, and CREATIVE_ASSETS.md to their templates.
+
+## 31 December 2026: document templates, phase 1
+
+- Added instructions/documents/DOCUMENTS.md: six document classes, length budgets, common parts, fill steps, and finishing checks.
+- Added one template for each class: messaging and positioning, PRD, bug report, KB article, incident update, and Show HN.
+- Each GTM template records whether its platform allows generated text. Where the platform forbids or restricts it, the agent writes the full draft with a `[REWRITE BY HAND]` warning, and the owner decides what to post.
+- The Show HN template drafts the title and first comment with that warning, because Hacker News does not allow generated or AI-edited text.
+- Added a repository test for template headers, copy markers, preambles, placeholders, links, and the selection table.
+- Linked the templates from WORKFLOW.md, the instruction README, TESTING.md, and LITERATE_ERRORS.md.
+
 ## 29 December 2026: creative asset and strategy product choices
 
 - Added a Creative Assets product choice for briefs, prompts, Python and Shell tools, Homebrew tools, and reviewed media.

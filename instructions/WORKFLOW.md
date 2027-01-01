@@ -85,6 +85,7 @@ Existing native platform instructions cover Apple platforms. The SDK guide index
 | Tenant boundaries or application permissions | [SECURITY_GUIDELINES.md](SECURITY_GUIDELINES.md#tenant-isolation) and [ACCESS_CONTROL.md](ACCESS_CONTROL.md) |
 | Browser keyboard bindings or shortcut tables | [KEYBOARD.md](frontend/KEYBOARD.md) |
 | Browser touch, mouse, trackpad, or pen gestures | [TOUCH.md](frontend/TOUCH.md) |
+| Writing a requirement, design, plan, review, test plan, user document, customer message, or launch material | [DOCUMENTS.md](documents/DOCUMENTS.md) |
 
 ## Select language guides
 
