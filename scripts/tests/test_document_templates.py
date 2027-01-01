@@ -30,6 +30,26 @@ HEADER = re.compile(
 LINK = re.compile(r"\]\(<?([^\s)>]+)>?\)")
 EXTERNAL = ("https:", "http:", "mailto:", "#")
 STRAY_ANGLE = re.compile(r"<(?!fill: |!--|/?(?:br|kbd|details|summary)\b)[A-Za-z]")
+CLASS_BY_FOLDER = {
+    "setup": "Setup",
+    "full": "Full document",
+    "records": "Short record",
+    "user": "User-facing",
+    "comms": "Customer comms",
+    "gtm": "GTM",
+}
+PUBLISHED = {"User-facing", "Customer comms", "GTM"}
+ORDERED_HEADINGS = {
+    "Setup": ("## Summary", "## Open questions"),
+    "Full document": ("## Summary", "## Risks and tradeoffs", "## Open questions", "## Appendix A: "),
+    "Short record": ("## Summary", "## Open questions"),
+    "User-facing": ("## What this is for", "## How to use it", "## Watch out for", "## FAQ", "## Details"),
+    "Customer comms": ("## What is happening", "## Who is affected", "## What to do", "## What happens next"),
+    "GTM": ("## Core message", "## Claims check", "## Call to action", "## Assets", "## Platform limits", "## Disclosures"),
+}
+# The KB article puts symptoms first for readers who arrive by searching.
+# The incident update uses one block for each incident stage.
+HEADING_EXCEPTIONS = {"user/kb-article.md", "comms/incident-update.md"}
 
 
 def templates():
@@ -53,6 +73,12 @@ def selection_table():
     """Return the 'Select a template' section of the guide."""
     text = GUIDE.read_text()
     return text.split("## Select a template", 1)[1].split("\n## ", 1)[0]
+
+
+def preamble_value(text, field):
+    """Return one value from the preamble table, or None."""
+    match = re.search(rf"(?m)^\| {re.escape(field)} \| (.+?) \|$", outside_body(text))
+    return match.group(1) if match else None
 
 
 class DocumentTemplateTests(unittest.TestCase):
@@ -110,6 +136,44 @@ class DocumentTemplateTests(unittest.TestCase):
             with self.subTest(path=path.relative_to(LIBRARY).as_posix()):
                 self.assertRegex(body(path.read_text()), r"(?m)^\| Generated text \|")
 
+
+    def test_template_class_matches_folder(self):
+        for path in templates():
+            folder = path.relative_to(LIBRARY).parts[0]
+            with self.subTest(path=path.relative_to(LIBRARY).as_posix()):
+                self.assertEqual(preamble_value(path.read_text(), "Class"), CLASS_BY_FOLDER[folder])
+
+    def test_metadata_form_matches_class(self):
+        for path in templates():
+            text = path.read_text()
+            copied = body(text).lstrip("\n")
+            with self.subTest(path=path.relative_to(LIBRARY).as_posix()):
+                if preamble_value(text, "Class") in PUBLISHED:
+                    self.assertTrue(copied.startswith("<!--\nStatus: "))
+                else:
+                    self.assertRegex(copied, r"(?m)^\| Status \| Owner \| Authors \| Updated \|")
+
+    def test_class_headings_appear_in_order(self):
+        for path in templates():
+            name = path.relative_to(LIBRARY).as_posix()
+            if name in HEADING_EXCEPTIONS:
+                continue
+            text = path.read_text()
+            copied = body(text)
+            with self.subTest(path=name):
+                positions = []
+                for heading in ORDERED_HEADINGS[preamble_value(text, "Class")]:
+                    match = re.search(rf"(?m)^{re.escape(heading)}", copied)
+                    self.assertIsNotNone(match, heading)
+                    positions.append(match.start())
+                self.assertEqual(positions, sorted(positions))
+
+    def test_short_records_have_no_appendices(self):
+        for path in templates():
+            text = path.read_text()
+            if preamble_value(text, "Class") == "Short record":
+                with self.subTest(path=path.relative_to(LIBRARY).as_posix()):
+                    self.assertNotRegex(body(text), r"(?m)^## Appendix")
 
 if __name__ == "__main__":
     unittest.main()
