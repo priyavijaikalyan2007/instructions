@@ -1048,3 +1048,11 @@ The owner decided the two answers. The agent proposed the general disclosure rul
 User: decisions lok good.
 
 Response: Recorded the three proposals as confirmed in ADR-016 and the status file.
+
+## 2 January 2027: remaining template issues
+
+User: merge everything into main please and sync. and fix the remaining issues please.
+
+Response: PRs #16, #17, and #18 were already merged; their branches show as unmerged only because of squash merges. Local main matched origin.
+Read the X and Reddit help pages in a browser: the X template now records its limits, and the Reddit rule is confirmed.
+Replaced the Windows-1252 dash in DOCUMENTATION.md so the file is valid UTF-8.

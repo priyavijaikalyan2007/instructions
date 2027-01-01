@@ -21,15 +21,15 @@ Created: 2027
 
 Read [DOCUMENTS.md](../DOCUMENTS.md) before you fill this template.
 
-Sources for the rules below, looked up on 2027-01-01:
-[Reddit rules](https://redditinc.com/policies/reddit-rules),
-[Reddit spam policy](https://support.reddithelp.com/hc/en-us/articles/360043504051),
-[Reddit Help: AI content](https://support.reddithelp.com/hc/en-us/articles/41180423371156),
-[Reddit Help: community AI rules](https://support.reddithelp.com/hc/en-us/articles/54521110412692), and
-[Reddit Help: post body length](https://support.reddithelp.com/hc/en-us/articles/360043034412).
-A research pass read these pages, but a second check could not reach them, so this summary is not confirmed against the page text:
-Reddit generally allows AI content, subject to each community's rules. It does not allow AI content that presents itself as human-generated,
-and communities can prohibit it. Read the pages in a browser to confirm before you rely on this.
+Sources for the rules below, read in a browser on 2027-01-02:
+[Reddit Help: spam](https://support.reddithelp.com/hc/en-us/articles/360043504051),
+[Reddit Help: manipulated content and misleading behavior](https://support.reddithelp.com/hc/en-us/articles/41180423371156),
+[Reddit Help: AI Info label](https://support.reddithelp.com/hc/en-us/articles/54521110412692), and
+[Reddit Help: Reddit Premium](https://support.reddithelp.com/hc/en-us/articles/360043034412), which gives the post body limits.
+The [Reddit Rules](https://redditinc.com/policies/reddit-rules) page was not opened: the browser refused the site.
+Reddit generally allows content made or changed with generative AI, subject to each community's rules and the Reddit Rules.
+It does not allow AI content that presents itself as human-generated, and it asks posters to disclose AI content with a tag or other indication.
+The AI Info tag covers images and videos, and moderators can still enforce their community's rules about AI content.
 Because the rule restricts generated text, the post and the first comment carry a warning to rewrite them by hand,
 and the post ends with a line that says an AI tool helped draft it.
 
@@ -118,11 +118,11 @@ Related: <fill: MESSAGING.md and the launch kit index>
 | Limit | Value | Source | Date checked |
 | --- | --- | --- | --- |
 | Title length | Set by each subreddit; no sitewide value stated | <fill: link to the subreddit rules> | <fill: YYYY-MM-DD> |
-| Body length | 40,000 characters, or 80,000 with Reddit Premium | <fill: link to the post body help> | <fill: YYYY-MM-DD> |
+| Body length | 40,000 characters, or 80,000 with Reddit Premium | <fill: link to the Reddit Premium help> | <fill: YYYY-MM-DD> |
 | Own business links | Be thoughtful about how often you post them | <fill: link to the spam policy> | <fill: YYYY-MM-DD> |
-| Generated text | Restricted: allowed unless it presents itself as human-generated, and subject to each subreddit's rules; see the Subreddits table. Drafts carry the rewrite warning and end with the disclosure line | <fill: link to the AI content help> | <fill: YYYY-MM-DD> |
+| Generated text | Restricted: allowed unless it presents itself as human-generated, disclosed with a tag or other indication, and subject to each subreddit's rules; see the Subreddits table. Drafts carry the rewrite warning and end with the disclosure line | <fill: link to the AI content help> | <fill: YYYY-MM-DD> |
 
 ## Disclosures
 
-<!-- guide: Say in the post that you are the maker. Reddit's AI label does not appear on text-only posts, so the AI disclosure is the disclosure line in the body. Also list affiliations and sample data in images. -->
+<!-- guide: Say in the post that you are the maker. Reddit's AI Info tag covers images and videos, so the AI disclosure for text is the disclosure line in the body. Also list affiliations and sample data in images. -->
 <!-- template:end -->

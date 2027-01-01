@@ -18,8 +18,8 @@ accurate, and accessible.
 
 ## Core Principles
 
-1.  **Audience-Centric:** Tailor content to the specific user persona (End User, Developer, Admin) — 
-   whether they are an agent extending the library, a developer integrating it, or a beginner learning web development.
+1.  **Audience-Centric:** Tailor content to the specific user persona (End User, Developer, Admin),
+    whether they are an agent extending the library, a developer integrating it, or a beginner learning web development.
 2.  **Living Documentation:** Documentation must evolve synchronously with the codebase.
 3.  **Visual Consistency:** The documentation must mirror the application's styling, branding, and user interface
     patterns to ensure a seamless user experience.
