@@ -123,6 +123,8 @@ For example, a native app can keep its playbooks under `playbooks/<app-name>/`.
 | [Architecture overview](setup/architecture-overview.md) | Setup | The project needs one current description of its components, data, and deployment | `ARCHITECTURE.md` |
 | [Messaging and positioning](setup/messaging.md) | Setup | The product needs one source of audience, promise, proof, and story for all launch material | `MESSAGING.md` |
 | [PRD](full/prd.md) | Full document | A feature needs agreed requirements before design starts | `specs/<topic>.prd.md` |
+| [Technical design](full/technical-design.md) | Full document | A change needs an agreed technical approach before implementation | `specs/<topic>.design.md` |
+| [Strategy analysis](full/strategy-analysis.md) | Full document | The owner needs a recommendation between options | `analysis/<date>-<topic>.md` |
 | [Bug report](records/bug-report.md) | Short record | Someone finds or reports a defect in this project | `bugreports/<id>-<slug>.md` |
 | [KB article](user/kb-article.md) | User-facing | Users search for an error code or a known symptom | `docs/kb/<ERROR_CODE>.md` |
 | [Incident update](comms/incident-update.md) | Customer comms | An incident affects customers now | `comms/<date>-<slug>.md` |
