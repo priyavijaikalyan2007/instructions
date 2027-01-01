@@ -163,4 +163,4 @@ The assets repository keeps its existing profile. Its owner can reconfigure it w
 
 DOCUMENTS.md and one template for each class are in instructions/documents/. See document-templates-design.md and document-templates-plan.md.
 Generated text (decided 1 January 2027): each GTM template follows its platform rule. Where generated text is not allowed, drafts carry a `[REWRITE BY HAND]` warning and the owner decides what to post.
-Next: owner review of phase 1, then a phase 2 plan for the other 33 templates and the remaining guide links.
+Owner approved phase 1 on 1 January 2027. Next: execute document-templates-phase-2-plan.md.

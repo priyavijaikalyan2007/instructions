@@ -177,6 +177,9 @@
     "bea52f22632ff1e322700d776daacf62a6252c02b1d5f10efe522e2d38bb671b",
     "f08098b66c57c85a9c49afb8a050e7e8821cf24500b499a79eab46c32ec242d7"
   ],
+  "instructions/maintenance/document-templates-phase-2-plan.md": [
+    "d7fe7c5b7d556df7d83667e59b74bcd09acea16d8cd45e2d7102eed3141454f4"
+  ],
   "instructions/maintenance/document-templates-plan.md": [
     "2fc94075db4092a2534a5c6e2236adc43b2458a0d2c0ddd8409e74a28220a875",
     "33db6e295448a19098a36a120faed55abd37a413e12725cb745a6c57b0674071",
@@ -225,6 +228,7 @@
     "767d2a98550e9373a87f4e7829f662dc95c2d8cc85953a9af7f65379a401ec4d",
     "83c64ef4097d5ad74c1196021388f7164d256b5203ccc5a01df1b5c594f367c0",
     "a9c8505d8b696f8f5d37c148783818615d4b4f67678204d021fb02d93d40bee6",
+    "f09af291ffaf2c5ed86e54b220a091e9a9e0c4cde6b06570d098c2c01e118c2a",
     "f2da7118ac843eef0066e2241668cea7d302cb1d10dce689ad9a55b5e87e3938"
   ],
   "instructions/maintenance/interview-navigation-review.md": [
