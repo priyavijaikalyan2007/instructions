@@ -65,6 +65,7 @@ Python packages belong in the project's Python environment and lockfile, not in 
 ## Briefs, prompts, and configuration
 
 Write each brief before you generate media for it. A brief states the use, the audience, the format, the sizes, and the acceptance criteria.
+For media made for a launch, start from the [launch kit](../documents/gtm/launch-kit.md) and [video script](../documents/gtm/video-script.md) templates.
 Keep usage metadata, such as placement and file names, out of model prompts unless the brief requires it.
 Generate prompts from briefs with a tool when there are many requests. Commit the generated prompts so that a review can compare them.
 Validate configuration files when they load. Reject unknown keys and out-of-range values with an error that names the file and the field.

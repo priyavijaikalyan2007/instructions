@@ -45,6 +45,7 @@ agentknowledge/            Concepts, decisions, and the append-only history
 Use stable, lowercase names separated by hyphens. Start file names with an ISO date when order matters, such as `2026-03-02-pricing-review.md`.
 Write your own output as Markdown. Use CSV for tables that others will import.
 Do not edit a PDF, document, or spreadsheet in place. Add a new version and record the change in its summary.
+Write research notes from the [research note template](../documents/records/research-note.md) and analyses from the [strategy analysis template](../documents/full/strategy-analysis.md).
 
 ## Records
 
