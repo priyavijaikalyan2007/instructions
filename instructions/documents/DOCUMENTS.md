@@ -142,6 +142,9 @@ For example, a native app can keep its playbooks under `playbooks/<app-name>/`.
 | [Reference](user/reference.md) | User-facing | Users need exact details of an API, a command-line tool, or configuration | `docs/reference/<area>.md` |
 | [KB article](user/kb-article.md) | User-facing | Users search for an error code or a known symptom | `docs/kb/<ERROR_CODE>.md` |
 | [Incident update](comms/incident-update.md) | Customer comms | An incident affects customers now | `comms/<date>-<slug>.md` |
+| [Known issue](comms/known-issue.md) | Customer comms | A confirmed defect affects users and no incident is active | `comms/<date>-<slug>.md` |
+| [Deprecation notice](comms/deprecation-notice.md) | Customer comms | A feature, API, or version will change incompatibly or be removed | `comms/<date>-<slug>.md` |
+| [Support reply](comms/support-reply.md) | Customer comms | Replying to one customer's report | `comms/<date>-<slug>.md` |
 | [Show HN](gtm/show-hn.md) | GTM | People can try the product now and the maker will answer questions | `marketing/<product>/show-hn.md` |
 
 ## Finishing checks
